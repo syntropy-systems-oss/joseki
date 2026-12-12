@@ -2,6 +2,8 @@
 
 Joseki measures how well an AI coding agent can train a game-playing model under fixed budgets. The agent edits a single `train.py`, tests it against a simulator and submits a recipe. Joseki grades the recipe on three seeds, then uses its ONNX checkpoints in a paired tournament. The games are chess, 9×9 Go and heads-up no-limit hold'em.
 
+**[Play against the bots](https://joseki.syntropy.systems/play) · [Live leaderboard](https://joseki.syntropy.systems/) · [Dataset](https://huggingface.co/datasets/syntropy-systems/joseki) · [Reproduce results](#reproduce-the-december-2026-benchmark)**
+
 Development happens on `main`. The tag `benchmark-2026-12-12-gemma` preserves the reference engine, historical file variants and offline checks for the [frozen Hugging Face dataset](https://huggingface.co/datasets/syntropy-systems/joseki/tree/18ce830b368c62b1fdcd58b23105f1d8fa3f6e4e). The [methods and limitations](METHODS.md) explain what each check establishes.
 
 For the [earlier 236-submission edition](https://huggingface.co/datasets/syntropy-systems/joseki/tree/22d6e5c4429a7fcea6f71c109f41e05158746d8c), select `benchmark-2026-12-12` and follow its README. The Gemma update adds seven submissions. Both tags contain identical engine and Docker files.
