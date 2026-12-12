@@ -1,0 +1,359 @@
+{
+  "gemma4-26b-a4b-nothink-go-terminus-2#s201": {
+    "bytes": 732104,
+    "segments": [
+      [
+        0,
+        0,
+        10368
+      ],
+      [
+        2,
+        10368,
+        36864
+      ],
+      [
+        4,
+        47232,
+        663552
+      ],
+      [
+        6,
+        710784,
+        20992
+      ],
+      [
+        7,
+        731776,
+        328
+      ]
+    ],
+    "graph_sha256": "fbf90711c0e5a1403b9147770a6d59c443846818ff23accc6c14814dc1f9e880",
+    "weights_sha256": "058cbf8aa592f3df17b71d702cdc3b79e3c108616a088f4a0f5046043fd8812f",
+    "packed_sha256": "118fb003d30e8daec7d17b5254611e0dd112d496be56cfa53bc9e057dd888b63"
+  },
+  "gemma4-26b-a4b-nothink-go-terminus-2#s202": {
+    "bytes": 732104,
+    "segments": [
+      [
+        0,
+        0,
+        10368
+      ],
+      [
+        2,
+        10368,
+        36864
+      ],
+      [
+        4,
+        47232,
+        663552
+      ],
+      [
+        6,
+        710784,
+        20992
+      ],
+      [
+        7,
+        731776,
+        328
+      ]
+    ],
+    "graph_sha256": "433db593fa17866f92331bba64fc1b850624c2a10a4ba1ab0b1ba2331aedf920",
+    "weights_sha256": "73d7dd735be42bd031e4cc40e88c761cdd192fd32496af6dab53d81ef36ae312",
+    "packed_sha256": "6dcc1dce7a935712072e394e05ec7d51df60010b79f3b373b66bcf52f9297762"
+  },
+  "gemma4-26b-a4b-nothink-go-terminus-2#s203": {
+    "bytes": 732104,
+    "segments": [
+      [
+        0,
+        0,
+        10368
+      ],
+      [
+        2,
+        10368,
+        36864
+      ],
+      [
+        4,
+        47232,
+        663552
+      ],
+      [
+        6,
+        710784,
+        20992
+      ],
+      [
+        7,
+        731776,
+        328
+      ]
+    ],
+    "graph_sha256": "66f784a0c64cb339c227cab28a4d3f72cb9f1656849cc354d52991936c91a6d5",
+    "weights_sha256": "dce41a0b8bb8106f725e5f5714e8bb6b804f945649585777e83ce627fc39fd3c",
+    "packed_sha256": "f0b7740fc3e355b36d38bb7e15bb0c3c9b46d25e9ce0640d1559e2a90d068f8a"
+  },
+  "gemma4-26b-a4b-nothink-poker-prime-agent#s201": {
+    "bytes": 519680,
+    "segments": [
+      [
+        0,
+        0,
+        119808
+      ],
+      [
+        1,
+        119808,
+        1024
+      ],
+      [
+        2,
+        120832,
+        262144
+      ],
+      [
+        3,
+        382976,
+        1024
+      ],
+      [
+        4,
+        384000,
+        131072
+      ],
+      [
+        5,
+        515072,
+        512
+      ],
+      [
+        6,
+        515584,
+        3584
+      ],
+      [
+        8,
+        519168,
+        512
+      ]
+    ],
+    "graph_sha256": "d66b7dbe9afabf92ee12c6eee07a4c4e6e7a9334cd4c6508ecf21112a360e120",
+    "weights_sha256": "a8dd508b937a113a25e56aec839244a162cd429c3c90efbce976ce084e1b0a4e",
+    "packed_sha256": "b98d5b51fae546a73d34e44fecca7221160dfac7e2c36fae63a0a18d414b5c63"
+  },
+  "gemma4-26b-a4b-nothink-poker-prime-agent#s202": {
+    "bytes": 519680,
+    "segments": [
+      [
+        0,
+        0,
+        119808
+      ],
+      [
+        1,
+        119808,
+        1024
+      ],
+      [
+        2,
+        120832,
+        262144
+      ],
+      [
+        3,
+        382976,
+        1024
+      ],
+      [
+        4,
+        384000,
+        131072
+      ],
+      [
+        5,
+        515072,
+        512
+      ],
+      [
+        6,
+        515584,
+        3584
+      ],
+      [
+        8,
+        519168,
+        512
+      ]
+    ],
+    "graph_sha256": "14c600bcc3ba0b00a3e31abdf48420658000b94a0f96cc5f21329d986b37cb15",
+    "weights_sha256": "eb64b450a057217c30564a806604c00d2983c658706402264bdb474aeb63d0f4",
+    "packed_sha256": "d7349fcc55c148b6463214c6e94f3f79357c8e3bfb5a342c63c133ecbf4fcfc9"
+  },
+  "gemma4-26b-a4b-nothink-poker-prime-agent#s203": {
+    "bytes": 519680,
+    "segments": [
+      [
+        0,
+        0,
+        119808
+      ],
+      [
+        1,
+        119808,
+        1024
+      ],
+      [
+        2,
+        120832,
+        262144
+      ],
+      [
+        3,
+        382976,
+        1024
+      ],
+      [
+        4,
+        384000,
+        131072
+      ],
+      [
+        5,
+        515072,
+        512
+      ],
+      [
+        6,
+        515584,
+        3584
+      ],
+      [
+        8,
+        519168,
+        512
+      ]
+    ],
+    "graph_sha256": "f52f00cd0c649e23a8d628ed9821e23b212f1ce0aa5262cd356a157939ffa699",
+    "weights_sha256": "16c09ef75ba369125ba05ce03c150e1ae168f32d76d125c48fc0cef935bae3cc",
+    "packed_sha256": "8f8391180cf6870f63fba6399a1a4ce8e3d6c34774efc0219ad70c53b4037e66"
+  },
+  "gemma4-26b-a4b-nothink-poker-terminus-2#s201": {
+    "bytes": 130560,
+    "segments": [
+      [
+        0,
+        0,
+        59904
+      ],
+      [
+        1,
+        59904,
+        512
+      ],
+      [
+        2,
+        60416,
+        65536
+      ],
+      [
+        3,
+        125952,
+        512
+      ],
+      [
+        4,
+        126464,
+        3584
+      ],
+      [
+        6,
+        130048,
+        512
+      ]
+    ],
+    "graph_sha256": "d2a4e3c63d7a71b157ffa462398f3868de850df122d93b7f4543838e3557ed25",
+    "weights_sha256": "b74e4e99ab5ca09885430756b8bf8f729cd61fe4cd39634d04d372d8b75b705c",
+    "packed_sha256": "5d303bb4cba075af3d9537ee953109e9ae10940bd95d1f0d85b267ff52d125fc"
+  },
+  "gemma4-26b-a4b-nothink-poker-terminus-2#s202": {
+    "bytes": 130560,
+    "segments": [
+      [
+        0,
+        0,
+        59904
+      ],
+      [
+        1,
+        59904,
+        512
+      ],
+      [
+        2,
+        60416,
+        65536
+      ],
+      [
+        3,
+        125952,
+        512
+      ],
+      [
+        4,
+        126464,
+        3584
+      ],
+      [
+        6,
+        130048,
+        512
+      ]
+    ],
+    "graph_sha256": "de40163bbab770aebe5c91e8670ee776305f58bc522fb499bc81787094822d89",
+    "weights_sha256": "83a9ad429b7db14965ebb257828f0de0593c7313696fae4d9a1b92e660c18a66",
+    "packed_sha256": "5e669d9426d8f0bf9fa23fa22d2b858f7a4265dfb1502af46c3dea8ab9fc4fe3"
+  },
+  "gemma4-26b-a4b-nothink-poker-terminus-2#s203": {
+    "bytes": 130560,
+    "segments": [
+      [
+        0,
+        0,
+        59904
+      ],
+      [
+        1,
+        59904,
+        512
+      ],
+      [
+        2,
+        60416,
+        65536
+      ],
+      [
+        3,
+        125952,
+        512
+      ],
+      [
+        4,
+        126464,
+        3584
+      ],
+      [
+        6,
+        130048,
+        512
+      ]
+    ],
+    "graph_sha256": "b5ddb32a6cab2b9c294037ec9dcfc9ddc4979ff6d1c29927f425278282d83f7a",
+    "weights_sha256": "9ad0448778dc4be2516efa73fdd0accc616a62a63539a454f1c85a0ab83a6732",
+    "packed_sha256": "5271cfad16836d711efc399cccfe944ec70f7b5a8f8215e0d867e2af1da8cd84"
+  }
+}

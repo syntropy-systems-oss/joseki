@@ -12,6 +12,7 @@ from pathlib import Path
 import numpy as np
 import pyarrow.parquet as pq
 
+from checkpoint_fingerprints import LAYOUTS, tournament_fingerprint
 from joseki.config import compute_base_state_sha256, load_config
 from joseki.core.arena import entrant_fingerprint, stable_game_identity
 from joseki.core.elo import compute_elo_ratings
@@ -22,7 +23,7 @@ from joseki.tasks import get_task
 from verify_sources import ROOT, RUNS, SOURCES, check, check_file, verify_sources
 
 # task -> number of non-anchor submissions, simulation parameter, archived match count
-TASKS = {"chess": (79, 48, 341292), "go": (76, 32, 316020), "poker": (81, 1, 417239)}
+TASKS = {"chess": (82, 48, 367536), "go": (78, 32, 332760), "poker": (83, 1, 435059)}
 COLUMNS = [
     "game_id",
     "white_id",
@@ -64,11 +65,18 @@ def check_submissions(directory: Path, *, bundles: bool) -> dict[str, dict]:
             )
         by_id[sid] = row
     check(set(by_id) == set(RUNS), "Receipt index and submission IDs disagree")
-    check(len(rows) == 242 and len(by_id) == 236, "Unexpected submission counts")
+    check(len(rows) == 249 and len(by_id) == 243, "Unexpected submission counts")
+    repacked = {
+        f"{sid}#s{seed['seed']}"
+        for sid, row in by_id.items()
+        for seed in json.loads(row["seeds_json"])
+        if seed["sha256"] != seed["original_graded_sha256"]
+    }
+    check(repacked == set(LAYOUTS) and len(repacked) == 9, "Unexpected set of repacked checkpoints")
     events = pq.read_table(directory / "tables/traces.parquet").to_pylist()
     unique = {(e["task"], e["submission_id"], e["event_idx"]): e for e in events}
     check(all(unique[e["task"], e["submission_id"], e["event_idx"]] == e for e in events), "Conflicting trace rows")
-    check(len(events) == 7960 and len(unique) == 7527, "Unexpected trace counts")
+    check(len(events) == 8156 and len(unique) == 7723, "Unexpected trace counts")
     distinct = len({h for row in by_id.values() for h in seed_hashes(row).values()})
     print(f"Submissions {len(rows)} rows, {len(by_id)} IDs. Traces {len(events)} rows, {len(unique)} events.")
     print(f"Checkpoint slots {len(by_id) * 3}, distinct checkpoint hashes {distinct}.")
@@ -109,8 +117,12 @@ def check_bundles(directory: Path, by_id: dict[str, dict]) -> None:
         for name, sha in mf["files"].items():
             check(not Path(name).is_absolute() and ".." not in Path(name).parts, f"Invalid manifest path {name}")
             check_file(root / name, sha)
+        for seed in mf["seeds"]:
+            eid = f"{sid}#s{seed['seed']}"
+            tournament_fingerprint(eid, seed, root / "seeds" / f"seed_{seed['seed']}" / "model.onnx")
         check((root / "train.py").read_text(encoding="utf-8") == row["train_py"], f"Submission text mismatch for {sid}")
     print(f"Verified {len(by_id)} bundles, source receipts, base states and budgets.")
+    print(f"Reconstructed {len(LAYOUTS)} original graphs and weight files from packed checkpoints.")
 
 
 def load_games(directory: Path, task: str, fps: dict[str, str]) -> list[MatchRecord]:
@@ -244,8 +256,9 @@ def verify_task(directory: Path, task: str, submissions: dict, lb: dict, native:
     for sid, row in submissions.items():
         if row["task"] != task:
             continue
-        for seed, sha in seed_hashes(row).items():
-            fps[f"{sid}#s{seed}"] = "sha256:" + sha[:16]
+        for seed in json.loads(row["seeds_json"]):
+            eid = f"{sid}#s{seed['seed']}"
+            fps[eid] = tournament_fingerprint(eid, seed)
     games = load_games(directory, task, fps)
     common = [g for g in games if g.opening_idx < 6]
     check_seed_summary(common, list(fps), lb, options)

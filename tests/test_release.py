@@ -13,14 +13,14 @@ from verify_sources import RUNS, SOURCES, check_file, reconstruct
 
 
 def test_historical_index_covers_the_rated_roster():
-    assert len(SOURCES["versions"]) == 11 and len(RUNS) == 236
+    assert len(SOURCES["versions"]) == 11 and len(RUNS) == 243
     assert SOURCES["reference_sha256"] not in {v["sha256"] for v in SOURCES["versions"].values()}
     assert {receipt[1] for receipt in RUNS.values()} == set(SOURCES["versions"])
 
 
 def test_historical_verifier_rejects_a_different_engine(monkeypatch):
     monkeypatch.setattr(verify_sources, "compute_joseki_code_sha256", lambda: "0" * 64)
-    with pytest.raises(ValueError, match="benchmark-2026-12-12"):
+    with pytest.raises(ValueError, match="benchmark-2026-12-12-gemma"):
         verify_sources.verify_sources()
 
 

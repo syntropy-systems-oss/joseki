@@ -2,7 +2,9 @@
 
 Joseki measures how well an AI coding agent can train a game-playing model under fixed budgets. The agent edits a single `train.py`, tests it against a simulator and submits a recipe. Joseki grades the recipe on three seeds, then uses its ONNX checkpoints in a paired tournament. The games are chess, 9×9 Go and heads-up no-limit hold'em.
 
-Development happens on `main`. The tag `benchmark-2026-12-12` preserves the reference engine, historical file variants and offline checks for the [frozen Hugging Face dataset](https://huggingface.co/datasets/syntropy-systems/joseki/tree/22d6e5c4429a7fcea6f71c109f41e05158746d8c). The [methods and limitations](METHODS.md) explain what each check establishes.
+Development happens on `main`. The tag `benchmark-2026-12-12-gemma` preserves the reference engine, historical file variants and offline checks for the [frozen Hugging Face dataset](https://huggingface.co/datasets/syntropy-systems/joseki/tree/18ce830b368c62b1fdcd58b23105f1d8fa3f6e4e). The [methods and limitations](METHODS.md) explain what each check establishes.
+
+For the [earlier 236-submission edition](https://huggingface.co/datasets/syntropy-systems/joseki/tree/22d6e5c4429a7fcea6f71c109f41e05158746d8c), select `benchmark-2026-12-12` and follow its README. The Gemma update adds seven submissions. Both tags contain identical engine and Docker files.
 
 **Read before comparing poker results.** Published pooled Elo includes additional games for a subset of players. The seed averages and poker BB/100 use the common six-pack schedule. The highest pooled Elo changes when the comparison is restricted to that common schedule. Both views are available from the verifier.
 
@@ -23,7 +25,7 @@ See [Contributing](CONTRIBUTING.md) for how fixes and benchmark releases fit tog
 From a clean Git checkout, select the tag before running the historical checks. Skip this step if you downloaded the source ZIP for this benchmark. When finished, use `git switch main` to resume development.
 
 ```sh
-git switch --detach benchmark-2026-12-12
+git switch --detach benchmark-2026-12-12-gemma
 ```
 
 The tag and the accompanying `SHA256SUMS` describe this release. Later engine changes are expected to have different hashes. The tag preserves the tools and all 11 historical source variants, whose hashes are recorded by the runs.
@@ -36,7 +38,7 @@ From the source root, use Python 3.11 or later.
 python3 verify_sources.py
 ```
 
-This checks the reference source and reconstructs the 11 package and Docker trees identified by the 236 published runs. To inspect one version, supply a submission ID or its 12-character source ID. The output directory must be new.
+This checks the reference source and reconstructs the 11 package and Docker trees identified by the 243 published runs. To inspect one version, supply a submission ID or its 12-character source ID. The output directory must be new.
 
 ```sh
 python3 verify_sources.py --extract 73b18ffe54a7 --out ../joseki-73b18ffe54a7
@@ -52,7 +54,7 @@ Use a source checkout on macOS or Linux with uv and Python 3.12. This path needs
 uv sync --locked --python 3.12 --extra dev --extra cpu
 uv run --no-sync python -m pytest -q tests/check_benchmark.py
 
-REV=22d6e5c4429a7fcea6f71c109f41e05158746d8c
+REV=18ce830b368c62b1fdcd58b23105f1d8fa3f6e4e
 uv run --no-sync hf download syntropy-systems/joseki \
   tables/leaderboard.parquet tables/submissions.parquet tables/matches.parquet \
   tables/traces.parquet web/snapshot.json native_ratings.json \
@@ -64,17 +66,18 @@ The verifier checks pinned file hashes, match identities, pooled Elo, bootstrap 
 
 ### Check bundles and replay a small sample
 
-The next download adds the published recipes, manifests and models. The first check hashes files without loading model graphs. The optional replay runs ONNX inference on six pinned models. It checks two matches per game with sides reversed. Neither command runs submitted Python, trains a model or calls an LLM.
+The next download adds the published recipes, manifests and models. The bundle check hashes the files and reconstructs the original external weights for nine repacked ONNX models in memory. It performs no inference. The two replay commands use ONNX inference to compare six fixed sample games and another 18 Gemma games. They run no submitted Python, train no models and call no LLMs.
 
 ```sh
-REV=22d6e5c4429a7fcea6f71c109f41e05158746d8c
+REV=18ce830b368c62b1fdcd58b23105f1d8fa3f6e4e
 uv run --no-sync hf download syntropy-systems/joseki --repo-type dataset \
   --revision "$REV" --include 'artifacts/*' --local-dir data
 uv run --no-sync python verify_results.py data --bundles
 uv run --no-sync python replay_sample.py data
+uv run --no-sync python replay_sample.py data --gemma
 ```
 
-Use the pinned dataset revision for all checks. Independent ONNX builds and hardware can produce numerical differences. The score verifier uses the stored outcomes and does not depend on identical inference across machines.
+Use the pinned dataset revision for all checks. The replay script defaults to `JOSEKI_ONNX_THREADS=1`. This reproduced all 24 samples on the verification machine. Other thread counts, ONNX builds or hardware can change the moves. See [the replay notes](METHODS.md#checkpoint-packing-and-replay). The score verifier uses the stored outcomes and does not depend on identical inference across machines.
 
 ## Run new experiments
 

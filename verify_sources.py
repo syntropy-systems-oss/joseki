@@ -61,7 +61,7 @@ def verify_sources() -> None:
     check(
         reference == SOURCES["reference_sha256"],
         f"Reference source mismatch ({reference}). Check the December results from a clean checkout "
-        "of benchmark-2026-12-12 or the corresponding release ZIP.",
+        "of benchmark-2026-12-12-gemma or the corresponding release ZIP.",
     )
     counts = Counter(row[1] for row in RUNS.values())
     versions = SOURCES["versions"]

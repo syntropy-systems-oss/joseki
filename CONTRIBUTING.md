@@ -10,7 +10,7 @@ Target `main` with every framework fix. Add a regression test and run the [devel
 
 ## Preserve published results
 
-The tag `benchmark-2026-12-12` identifies the code for checking the December dataset. The historical test in `tests/check_benchmark.py` runs explicitly on the tag, where it checks each reconstructed tree with its own hash function. The regular suite on `main` allows the engine to evolve. A changed hash is expected after an engine edit.
+The tag `benchmark-2026-12-12-gemma` identifies the verification code for the 243-submission release. The earlier `benchmark-2026-12-12` tag preserves the 236-submission edition. The historical test in `tests/check_benchmark.py` runs explicitly on the tag, where it checks each reconstructed tree with its own hash function. The regular suite on `main` allows the engine to evolve. A changed hash is expected after an engine edit.
 
 If a fix affects a published result, describe the scope and impact in a correction linked to that benchmark. Leave the original tag and dataset revision in place. For a new benchmark, record a fresh tag, commit, source digests, configuration and dataset revision.
 

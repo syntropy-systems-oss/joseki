@@ -234,6 +234,24 @@
       "227742ba2c054ff1817b1b4fc674bd754a1303a0073a5c660193b6b197c43258",
       "60b5e707d151238ce60334a32a40353719ab3865c4a3bf753e8bb69a94cf243b"
     ],
+    "gemma4-26b-a4b-nothink-chess-pi": [
+      "chess",
+      "866202502775",
+      "34c394a6f5a6c8f70985ad9187e964e224a6d0c2c93736092bbc769622ad91bd",
+      "d701d550ae5c9ee17230d16c344ba30725607460edb83e4b80ed6b2446040a34"
+    ],
+    "gemma4-26b-a4b-nothink-chess-prime-agent": [
+      "chess",
+      "866202502775",
+      "432b06415d5d2412bf8944082fd64863c8d2995eb8042426bfe92230d5ff14f7",
+      "96f1c7cd61c44d23aa6ec75321064b27a5fa7b865b39120ee62e47b99c75d8b3"
+    ],
+    "gemma4-26b-a4b-nothink-chess-terminus-2": [
+      "chess",
+      "866202502775",
+      "82aecce176b00af0ed9336c6cb36b2fa976c88804bf42005b7d964ef2a53c214",
+      "a24bd9721f6ef69fde10c3efbf44cb67e2e0423ee53cb4212ee569c0117f01c1"
+    ],
     "gpt-6.3-astra-high-chess-pi": [
       "chess",
       "866202502775",
@@ -702,6 +720,18 @@
       "111d28f1d53ad27f5d2f3e016313dd645c3ecdbdf408717b6c6e342f2a8cf3e0",
       "fbef3d67c79543d3d529e6983a10cdb9cc899fc6598083eccea78469eb4323ca"
     ],
+    "gemma4-26b-a4b-nothink-go-prime-agent": [
+      "go",
+      "866202502775",
+      "0ee2f11c75fbb1d8dc5aec10aff98171c520618492d104fa03bbde85df90322e",
+      "c038d17f71bf62ad19a434f9d0a40ed28eb6a25db92c52d826d1b7e6d24670e3"
+    ],
+    "gemma4-26b-a4b-nothink-go-terminus-2": [
+      "go",
+      "866202502775",
+      "fc62326b620900248fe0a2591b63143a59e67bb3262d56354f35299e5847cc07",
+      "4caa94e5e79350dcddda8e2063f50124be2354af7ed21d11e3172255b9db8758"
+    ],
     "gpt-6.3-astra-high-go-pi": [
       "go",
       "866202502775",
@@ -1151,6 +1181,18 @@
       "d3f74df15ccc",
       "a58023d3fdce6486bb1646aaabf61c17f3f5827293d9ca0c2c0ee2053909d98a",
       "0c5b045f575d79cf9d7de31c50c955ccf3bf9c164da6ebc1de2ef05c82dc28b5"
+    ],
+    "gemma4-26b-a4b-nothink-poker-prime-agent": [
+      "poker",
+      "866202502775",
+      "2fcd6c690ffb1fc33b83cb252cf1bcaf22575019f9f7028ce0fb02517e7b1370",
+      "ee4ba9a059a3bfa4499181aab81480a49ec83e975873df119b8311319f4e9d12"
+    ],
+    "gemma4-26b-a4b-nothink-poker-terminus-2": [
+      "poker",
+      "866202502775",
+      "32c6ceb5d04c1a4f647c5a22dbf870b0dfd220e25568fb5087e0d4587c69dd99",
+      "8bce52240d43c9ec50451fe3a624b5d7c8502e24c8ed8d99c61ae9b6232a5e1e"
     ],
     "gemma4-26b-a4b-poker-prime-agent": [
       "poker",

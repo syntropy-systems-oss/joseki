@@ -197,6 +197,19 @@
       "base_url": "http://127.0.0.1:8000/v1",
       "api_key": "local"
     },
+    "gemma4-26b-a4b-nothink": {
+      "model_spec": "openai:gemma-4-26b-a4b-it-qat-4bit",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
     "gpt-5.6-luna-high": {
       "model_spec": "openai:gpt-5.6-luna",
       "context_window": 200000,
