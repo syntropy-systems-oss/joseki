@@ -1,0 +1,6 @@
+# Grading/retraining container image (used ONLY post-submission by `joseki retrain`, NEVER for agent sessions).
+FROM joseki-runtime
+WORKDIR /opt/joseki
+COPY joseki/ ./joseki/
+ENV PYTHONPATH="/opt/joseki"
+WORKDIR /workspace

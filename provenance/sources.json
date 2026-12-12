@@ -1,0 +1,212 @@
+{
+  "dataset": "syntropy-systems/joseki",
+  "revision": "22d6e5c4429a7fcea6f71c109f41e05158746d8c",
+  "reference_sha256": "d290aa27ad9958de9e5b92e17ced3e2351beb475b5f1bf02b898d88701721fc3",
+  "tables_sha256": {
+    "tables/leaderboard.parquet": "344342691750221607899082c613620bfc6c6d3dbdf68a72ba1b255714da14c5",
+    "tables/matches.parquet": "24d58029e45d960a15de03849024a2c04e64d7d1a50abd36d441b9ae915b2bf8",
+    "tables/submissions.parquet": "28d0a5c144d14dd02c3e36e824434c42dfd708e34b4405459f3510e7fe577e47",
+    "tables/traces.parquet": "3a35504695eb6ef93f6145c6f11d6dd1563aa78bb1b6dbf22f31a61d1afedafe"
+  },
+  "supplement_sha256": {
+    "native_ratings.json": "a94bb9c4d2a862be0ae5c48c46a8f47e111cf9ca826fa640ecb6495a1c7c5933",
+    "web/snapshot.json": "05c2f2255545f0ef553b8e7e147931ce3435aa57b3473929f78433014ff90882"
+  },
+  "engine_files": [
+    "docker/Dockerfile",
+    "docker/Dockerfile.agent",
+    "docker/Dockerfile.grader",
+    "docker/Dockerfile.harnesses",
+    "docker/Dockerfile.pi",
+    "docker/joseki_terminus2.py",
+    "joseki/__init__.py",
+    "joseki/actions.py",
+    "joseki/cli.py",
+    "joseki/config.py",
+    "joseki/core/__init__.py",
+    "joseki/core/arena.py",
+    "joseki/core/backends.py",
+    "joseki/core/batched_mcts.py",
+    "joseki/core/contracts.py",
+    "joseki/core/elo.py",
+    "joseki/core/env_budget.py",
+    "joseki/core/execution.py",
+    "joseki/core/flop_runner.py",
+    "joseki/core/hardware.py",
+    "joseki/core/ledger.py",
+    "joseki/core/onnx_cache.py",
+    "joseki/core/pool.py",
+    "joseki/core/proxy.py",
+    "joseki/core/proxy_bridge.py",
+    "joseki/core/retrain.py",
+    "joseki/core/task.py",
+    "joseki/env_factory.py",
+    "joseki/harnesses/__init__.py",
+    "joseki/harnesses/base.py",
+    "joseki/harnesses/pi/__init__.py",
+    "joseki/harnesses/pi/adapter.py",
+    "joseki/harnesses/pi/extension.ts",
+    "joseki/harnesses/prime/__init__.py",
+    "joseki/harnesses/prime/adapter.py",
+    "joseki/harnesses/prime/skill/SKILL.md",
+    "joseki/harnesses/prime/skill/pyproject.toml",
+    "joseki/harnesses/prime/skill/src/joseki_actions/__init__.py",
+    "joseki/harnesses/terminus2/__init__.py",
+    "joseki/harnesses/terminus2/adapter.py",
+    "joseki/runner.py",
+    "joseki/tasks/__init__.py",
+    "joseki/tasks/chess/__init__.py",
+    "joseki/tasks/chess/encoding.py",
+    "joseki/tasks/chess/mcts.py",
+    "joseki/tasks/chess/openings.py",
+    "joseki/tasks/chess/task.py",
+    "joseki/tasks/go/__init__.py",
+    "joseki/tasks/go/board.py",
+    "joseki/tasks/go/mcts.py",
+    "joseki/tasks/go/openings.py",
+    "joseki/tasks/go/task.py",
+    "joseki/tasks/poker/__init__.py",
+    "joseki/tasks/poker/cards.py",
+    "joseki/tasks/poker/engine.py",
+    "joseki/tasks/poker/match.py",
+    "joseki/tasks/poker/task.py"
+  ],
+  "versions": {
+    "228739884e77": {
+      "sha256": "228739884e7793abcc1869bfd93e879623a0878a70cb9adaac54fddf1d8ce6dd",
+      "runs": 13,
+      "overrides": {
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "3612d249bd3890d4ce3bf237baa2ce9995c29b25e611ba2860617ab950c20445",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40",
+        "joseki/runner.py": "db94a5007be0b2a8c2413f03e0fc4ef79358e104c66907655465e56d0620e288"
+      }
+    },
+    "3d885501ec82": {
+      "sha256": "3d885501ec8224f46dbd566762714a3156fd39bce60a953b05593aeccdf11bf5",
+      "runs": 16,
+      "overrides": {
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "f5d1bb3b48bedd9b889e5e3d9af718d891715bf1e8eb89de5bd094033ba31f46",
+        "joseki/core/execution.py": "a89e35b37014cad6625d65a26be28694a0886796d0483ae8537310a5508950bd",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40",
+        "joseki/harnesses/prime/adapter.py": "89e9e67d92b49e4216ca451e659c13b86ad00229dcca77fcd2089f728bf4ee85",
+        "joseki/runner.py": "db94a5007be0b2a8c2413f03e0fc4ef79358e104c66907655465e56d0620e288"
+      }
+    },
+    "490d5f37cd5a": {
+      "sha256": "490d5f37cd5af5d3ac6186d75cd0d0818b78b890d8a6cf4eebfcc4b864d04c65",
+      "runs": 16,
+      "overrides": {
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "3612d249bd3890d4ce3bf237baa2ce9995c29b25e611ba2860617ab950c20445",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40",
+        "joseki/runner.py": "31c0ebbf9bf49fdce01bc854eaea235b32646989ef3a8fb5ab2e077634b49a7f"
+      }
+    },
+    "51b6a137ece1": {
+      "sha256": "51b6a137ece1ffa9021297a78ae07f66ff2761560a2695eb984c1af837fb65b8",
+      "runs": 60,
+      "overrides": {
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "f5d1bb3b48bedd9b889e5e3d9af718d891715bf1e8eb89de5bd094033ba31f46",
+        "joseki/core/execution.py": "a89e35b37014cad6625d65a26be28694a0886796d0483ae8537310a5508950bd",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40",
+        "joseki/runner.py": "db94a5007be0b2a8c2413f03e0fc4ef79358e104c66907655465e56d0620e288"
+      }
+    },
+    "73b18ffe54a7": {
+      "sha256": "73b18ffe54a7b3c26f7f7a6cee60a617cc443b315bd2bda105998eb06152bab0",
+      "runs": 67,
+      "overrides": {
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "3612d249bd3890d4ce3bf237baa2ce9995c29b25e611ba2860617ab950c20445",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40"
+      }
+    },
+    "866202502775": {
+      "sha256": "8662025027750afb22b2952ca8269e892ec3edce8e9eaa609c3317884ff613c1",
+      "runs": 15,
+      "overrides": {
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40"
+      }
+    },
+    "8de04a506163": {
+      "sha256": "8de04a506163d1dc46c5590b1872993a15d7d1e4c22ff7a1b314386be6841ccf",
+      "runs": 5,
+      "overrides": {
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "3612d249bd3890d4ce3bf237baa2ce9995c29b25e611ba2860617ab950c20445",
+        "joseki/core/execution.py": "a89e35b37014cad6625d65a26be28694a0886796d0483ae8537310a5508950bd",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40",
+        "joseki/runner.py": "db94a5007be0b2a8c2413f03e0fc4ef79358e104c66907655465e56d0620e288"
+      }
+    },
+    "9283443664fa": {
+      "sha256": "9283443664fa8c7602bf621ea04359182d7bd8bb0b3af7a184a2746bedbdca2a",
+      "runs": 9,
+      "overrides": {
+        "joseki/actions.py": "1242d53393db17a35c468e269add0e2d18fd60ccbd2aecce24e938e71ba43b54",
+        "joseki/cli.py": "74ec1da2c02ccc0d60b43b54501e59bfe84a6bf53a2232944dff62a10f839939",
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "f5d1bb3b48bedd9b889e5e3d9af718d891715bf1e8eb89de5bd094033ba31f46",
+        "joseki/core/execution.py": "a89e35b37014cad6625d65a26be28694a0886796d0483ae8537310a5508950bd",
+        "joseki/core/flop_runner.py": "057c9802a2c1090905d752dc8f005633c9c1d346f5396decebd943f2dde6f824",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40",
+        "joseki/harnesses/prime/adapter.py": "89e9e67d92b49e4216ca451e659c13b86ad00229dcca77fcd2089f728bf4ee85",
+        "joseki/runner.py": "9bcad7c3f2fea4ece18deb271d9d0ce0e94d9b4d9d69f9bd24390a36ce3ed54a"
+      }
+    },
+    "c2e21560fa63": {
+      "sha256": "c2e21560fa63f3956f355cb42ac8922ae502a31901de8c2069584e64133fe942",
+      "runs": 3,
+      "overrides": {
+        "joseki/core/backends.py": "3612d249bd3890d4ce3bf237baa2ce9995c29b25e611ba2860617ab950c20445",
+        "joseki/core/pool.py": "0a24cf1e47acfc50a3bac127dc5720e49b7e5d1d0e50f6efa10c5b8604a53b40"
+      }
+    },
+    "c7842f7eca15": {
+      "sha256": "c7842f7eca154ee10843f548d538a36188eee958aee0862f219e729d6a907507",
+      "runs": 7,
+      "overrides": {
+        "joseki/actions.py": "086392e33d0c704fd98b2d2f8ee19d56d53080210a0e0659da04b99366590a6b",
+        "joseki/cli.py": "02051a4c38f1ed662bfa095bf4aa8e5098be95c379dce0b9751aa822c3bf111b",
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "025cf0330045e1ed934ce027c1248786ad6df91073c7a6b6a41bb7c5b1e088cf",
+        "joseki/core/execution.py": "a89e35b37014cad6625d65a26be28694a0886796d0483ae8537310a5508950bd",
+        "joseki/core/flop_runner.py": "8d9326fb881bb96add4fb6f0dd4eee2f3da1101b0bae3d1c9c002e5b8d0d1818",
+        "joseki/core/ledger.py": "e741345bd7373d3b30c8047e19f61a81b93283266cb0f88dba258c3a08b18971",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "77c765130e713b1835c9b90201792dc06945fad8d6e9957f25c7d86ac44d9b1e",
+        "joseki/harnesses/base.py": "7a171754c7e5afc8c2b8904115d210145e84a5b9ffb15f720e3af63c31274dff",
+        "joseki/harnesses/pi/adapter.py": "8974e2322efeb3ba5a47c9fab64682201b2ae8e4f20c5fbfc9c78f1c18206025",
+        "joseki/harnesses/prime/adapter.py": "45375ec1d5bcc41e8a6202ca2b28ecbe809cf212d553567afe43b6ed639511b7",
+        "joseki/harnesses/terminus2/adapter.py": "2dd1efd4bc3bb556747ed0abb331bad1a0c5ddc8dfd2064660ee19252902f444",
+        "joseki/runner.py": "1175c312b2c01e68e2d2ab39ad6a6809ecb561d38331757ef12414f335a048ae"
+      }
+    },
+    "d3f74df15ccc": {
+      "sha256": "d3f74df15ccc9afae1a3af224f47ea3ef7eb9eea6273d48682bd2a462b7aef4b",
+      "runs": 25,
+      "overrides": {
+        "joseki/actions.py": "1242d53393db17a35c468e269add0e2d18fd60ccbd2aecce24e938e71ba43b54",
+        "joseki/cli.py": "74ec1da2c02ccc0d60b43b54501e59bfe84a6bf53a2232944dff62a10f839939",
+        "joseki/core/arena.py": "6e880ecac47383c0bea186f0414ecfa1341076e968394190b2cae141ab41528e",
+        "joseki/core/backends.py": "f5d1bb3b48bedd9b889e5e3d9af718d891715bf1e8eb89de5bd094033ba31f46",
+        "joseki/core/execution.py": "a89e35b37014cad6625d65a26be28694a0886796d0483ae8537310a5508950bd",
+        "joseki/core/flop_runner.py": "057c9802a2c1090905d752dc8f005633c9c1d346f5396decebd943f2dde6f824",
+        "joseki/core/onnx_cache.py": "41ca1db4435c4b373b59a68962482f1296986e8db98b301dc32505d74e23736c",
+        "joseki/core/pool.py": "77c765130e713b1835c9b90201792dc06945fad8d6e9957f25c7d86ac44d9b1e",
+        "joseki/harnesses/prime/adapter.py": "89e9e67d92b49e4216ca451e659c13b86ad00229dcca77fcd2089f728bf4ee85",
+        "joseki/runner.py": "9bcad7c3f2fea4ece18deb271d9d0ce0e94d9b4d9d69f9bd24390a36ce3ed54a"
+      }
+    }
+  }
+}

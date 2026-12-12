@@ -1,0 +1,263 @@
+"""Single clean rollout runner — Joseki manages where/when it runs; the harness owns 100% of the loop."""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import subprocess
+import tempfile
+import time
+from pathlib import Path
+from typing import Any
+
+from .actions import ActionRunner
+from .config import (
+    JosekiConfig,
+    compute_base_state_sha256,
+    compute_git_commit,
+    compute_joseki_code_sha256,
+    load_config,
+)
+from .core.backends import make_backend
+from .core.execution import ContainerConfig, Execution
+from .core.hardware import hardware_info
+from .core.ledger import RunLedger
+from .core.proxy import MeteringProxy
+from .core.proxy_bridge import container_proxy
+from .core.retrain import has_valid_python_syntax, sha256_file
+from .env_factory import build_readonly_env, init_minimal_workspace, minimal_prompt
+from .harnesses import get_harness
+
+
+def run_experiment(
+    game: str,
+    model: str,
+    harness: str,
+    *,
+    config: JosekiConfig | None = None,
+    run_id: str | None = None,
+    out_root: Path | None = None,
+    sandbox: str = "docker",
+    image: str | None = None,
+    paranoid: bool | None = None,
+    verbose: bool = True,
+) -> dict[str, Any]:
+    """Run one orthogonal (game, model, harness) experiment strictly driven by joseki.config.json."""
+    cfg = config or load_config()
+    game_cfg = cfg.get_game(game)
+    model_cfg = cfg.get_model(model)
+    adapter = get_harness(harness)
+    eff_paranoid = model_cfg.paranoid if paranoid is None else bool(paranoid)
+
+    root = (out_root or (Path.cwd() / ".joseki" / "runs")).resolve()
+    rid = run_id or f"{game_cfg.name}-{model_cfg.name}-{adapter.name}-{int(time.time())}"
+    run_dir = root / rid
+    workspace = run_dir / "workspace"
+    env_dir = run_dir / "readonly_env"
+    trace_path = run_dir / "trace.jsonl"
+    run_json_path = run_dir / "run.json"
+
+    run_dir.mkdir(parents=True, exist_ok=True)
+    # Start fresh if reusing an existing run_id so stale workspace/trace/retrain files are never mixed
+    for stale in (workspace, run_dir / "retrain", run_dir / "submit_attempts"):
+        if stale.exists():
+            shutil.rmtree(stale)
+    trace_path.write_text("", encoding="utf-8")
+    starter_sha = init_minimal_workspace(game_cfg.name, workspace)
+    build_readonly_env(game_cfg.name, env_dir)
+
+    joseki_code_sha = compute_joseki_code_sha256()
+    git_commit = compute_git_commit()
+    base_state_sha = compute_base_state_sha256(workspace, env_dir)
+
+    ledger = RunLedger(
+        compute_budget=game_cfg.compute_budget,
+        train_budget=game_cfg.train_budget,
+        max_no_edit_turns=cfg.max_no_edit_turns,
+        max_turns=cfg.max_turns,
+        max_billed_tokens=cfg.max_billed_tokens,
+        max_wall_seconds=cfg.max_wall_seconds,
+        max_submit_attempts=cfg.max_submit_attempts,
+    )
+    proxy_ref: list[MeteringProxy] = []
+    review_pause_s = 0.0
+
+    def _on_review_pause(wait_s: float) -> None:
+        nonlocal review_pause_s
+        w = max(0.0, float(wait_s))
+        review_pause_s += w
+        if proxy_ref:
+            proxy_ref[0]._started_at += w
+
+    action_runner = ActionRunner(
+        game_cfg=game_cfg,
+        run_dir=run_dir,
+        workspace=workspace,
+        env_dir=env_dir,
+        ledger=ledger,
+        starter_sha256=starter_sha,
+        sandbox=sandbox,
+        image="joseki-runtime",
+        device="cpu",
+        paranoid=eff_paranoid,
+        on_review_pause=_on_review_pause,
+    )
+    backend = make_backend(
+        model_cfg.model_spec,
+        temp=model_cfg.temp,
+        base_url=model_cfg.base_url,
+        api_key=model_cfg.api_key,
+        extra_body=model_cfg.extra_body,
+    )
+    model_alias = model_cfg.model_spec.split(":", 1)[-1].split("@", 1)[0]
+    agent_img = image or adapter.default_image
+    hardware = (
+        {
+            "sandbox": sandbox,
+            "device": "cpu",
+            "agent_image": agent_img,
+            "compute_image": "joseki-runtime",
+            "controller": hardware_info(),
+        }
+        if sandbox in ("docker", "podman")
+        else {**hardware_info(), "sandbox": "host"}
+    )
+    t0 = time.perf_counter()
+
+    def _build_record(*, exit_code: int | None = None, stop_reason: str | None = None) -> dict[str, Any]:
+        ledger.session_wall_seconds = round(max(0.0, time.perf_counter() - t0 - review_pause_s), 3)
+        train_py = workspace / "train.py"
+        default_stop = "submitted" if proxy.submitted else ("running" if exit_code is None else "completed")
+        return {
+            "version": cfg.version,
+            "run_id": rid,
+            "task": game_cfg.name,
+            "driver": adapter.name,
+            "model_name": model_cfg.name,
+            "model_spec": model_cfg.model_spec,
+            "backend": backend.name,
+            "inference": model_cfg.to_dict(),
+            "git_commit": git_commit,
+            "joseki_code_sha256": joseki_code_sha,
+            "base_state_sha256": base_state_sha,
+            "starter_train_sha256": starter_sha,
+            "final_train_sha256": sha256_file(train_py) if train_py.is_file() else "",
+            "unchanged_starter": (sha256_file(train_py) == starter_sha) if train_py.is_file() else True,
+            "recipe_syntax_ok": has_valid_python_syntax(train_py) if train_py.is_file() else False,
+            "submitted": bool(proxy.submitted),
+            "stop_reason": stop_reason or proxy.stop_reason or default_stop,
+            "exit_code": exit_code,
+            "ledger": ledger.to_dict(),
+            "hardware": hardware,
+        }
+
+    def _flush_run_json() -> None:
+        run_json_path.write_text(json.dumps(_build_record(), indent=2), encoding="utf-8")
+
+    proxy = MeteringProxy(
+        backend,
+        ledger,
+        workspace,
+        trace_path,
+        on_test=action_runner.handle_test,
+        on_submit=action_runner.handle_submit,
+        on_turn_flush=_flush_run_json,
+        model_alias=model_alias,
+        default_max_tokens=model_cfg.turn_max_tokens,
+    )
+    proxy_ref.append(proxy)
+    proxy.start()
+    _flush_run_json()
+
+    prompt = minimal_prompt(game_cfg, cfg=cfg)
+    rc = 0
+    try:
+        with tempfile.TemporaryDirectory(prefix="joseki-rt-") as rt_tmp:
+            runtime_dir = Path(rt_tmp)
+            os.chmod(runtime_dir, 0o777)
+
+            if sandbox in ("docker", "podman"):
+                exec_cfg = Execution(
+                    ContainerConfig(sandbox, image or adapter.default_image),
+                    device="cpu",
+                    extra_mounts=(
+                        (env_dir / "joseki_env.py", "/opt/joseki_env/joseki_env.py", "ro"),
+                        (runtime_dir, "/opt/joseki_runtime", "rw"),
+                    ),
+                )
+                with exec_cfg.session(workspace) as session, container_proxy(session, proxy.port) as bridge_url:
+                    launch = adapter.prepare(
+                        runtime_dir=runtime_dir,
+                        workspace_mount="/workspace",
+                        model_alias=model_alias,
+                        base_url=bridge_url,
+                        api_key=proxy.api_key,
+                        context_window=model_cfg.context_window,
+                        turn_max_tokens=model_cfg.turn_max_tokens,
+                        prompt=prompt,
+                    )
+                    run_env = dict(launch.env)
+                    log_path = run_dir / "harness.log"
+                    with log_path.open("w", encoding="utf-8") as logf:
+                        proc = session.popen(
+                            ["/bin/sh", "-lc", launch.command],
+                            extra_env=run_env,
+                            stdin=subprocess.DEVNULL,
+                            stdout=logf,
+                            stderr=subprocess.STDOUT,
+                        )
+                        watchdog_s = float(cfg.max_wall_seconds) + 600.0 if cfg.max_wall_seconds and cfg.max_wall_seconds > 0 else None
+                        try:
+                            rc = proc.wait(timeout=watchdog_s)
+                        except subprocess.TimeoutExpired:
+                            proc.kill()
+                            proc.wait()
+                            proxy.stop_reason = proxy.stop_reason or "max_wall_seconds"
+                            rc = 124
+            else:
+                launch = adapter.prepare(
+                    runtime_dir=runtime_dir,
+                    workspace_mount=str(workspace),
+                    model_alias=model_alias,
+                    base_url=proxy.base_url,
+                    api_key=proxy.api_key,
+                    context_window=model_cfg.context_window,
+                    turn_max_tokens=model_cfg.turn_max_tokens,
+                    prompt=prompt,
+                )
+                run_env = os.environ.copy()
+                run_env.update(launch.env)
+                prev_py = run_env.get("PYTHONPATH", "")
+                run_env["PYTHONPATH"] = f"{prev_py}{os.pathsep}{env_dir}" if prev_py else str(env_dir)
+                log_path = run_dir / "harness.log"
+                with log_path.open("w", encoding="utf-8") as logf:
+                    proc = subprocess.run(
+                        ["/bin/sh", "-lc", launch.command],
+                        cwd=str(workspace),
+                        env=run_env,
+                        stdout=logf,
+                        stderr=subprocess.STDOUT,
+                    )
+                    rc = proc.returncode
+    finally:
+        proxy.stop()
+        backend.close()
+
+    final_stop = proxy.stop_reason or (
+        "submitted"
+        if proxy.submitted
+        else (proxy._current_limit_reason() or (f"exit_{rc}" if rc else "completed"))
+    )
+    record = _build_record(exit_code=rc, stop_reason=final_stop)
+    run_json_path.write_text(json.dumps(record, indent=2), encoding="utf-8")
+    with trace_path.open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"ts": time.time(), "type": "run_end", "summary": record}) + "\n")
+    if verbose:
+        print(
+            f"[joseki] {rid} | submitted={record['submitted']} | stop={record['stop_reason']} | "
+            f"turns={ledger.turns} | billed_tok={ledger.billed_agent_tokens:,} | "
+            f"test_runs={ledger.test_runs} | submits={ledger.submit_attempts}",
+            flush=True,
+        )
+    return record

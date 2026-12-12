@@ -1,0 +1,79 @@
+[project]
+name = "joseki"
+version = "0.3.2.post1"
+description = "Orthogonal budgeted ML-engineering benchmark for autonomous AI agents."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Syntropy Systems, Inc." }]
+requires-python = ">=3.11"
+dependencies = [
+    "python-chess>=1.999",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "torch>=2.4",
+    "onnx>=1.16",
+    "onnxscript>=0.1",
+    "onnxruntime>=1.19",
+    "rich>=13.7",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "httpx>=0.27",
+    "huggingface-hub>=0.25",
+    "pyarrow>=17.0",
+    "tiktoken>=0.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.8"]
+cpu = ["torch>=2.4"]
+cuda = ["torch>=2.4; sys_platform == 'linux'"]
+
+[tool.uv]
+conflicts = [[{ extra = "cpu" }, { extra = "cuda" }]]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", extra = "cpu", marker = "sys_platform == 'linux'" },
+    { index = "pypi", extra = "cuda", marker = "sys_platform == 'linux'" },
+]
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[project.scripts]
+joseki = "joseki.cli:main"
+
+[project.urls]
+Dataset = "https://huggingface.co/datasets/syntropy-systems/joseki"
+
+[project.entry-points."joseki.tasks"]
+chess = "joseki.tasks.chess.task:ChessTask"
+go = "joseki.tasks.go.task:Go9Task"
+go9 = "joseki.tasks.go.task:Go9Task"
+poker = "joseki.tasks.poker.task:PokerTask"
+
+[project.entry-points."joseki.backends"]
+openai = "joseki.core.backends:make_openai_backend"
+anthropic = "joseki.core.backends:make_anthropic_backend"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["joseki"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]

@@ -1,0 +1,27 @@
+# Zero-compute agent sandbox image: contains ONLY the harnesses (pi, prime-agent, terminus-2).
+# Removes /opt/joseki/.venv (PyTorch, ONNX, game engines) so no harness can execute unmetered
+# training or simulation inside the agent container — all compute runs via `test` / `submit`
+# inside separate ephemeral `joseki-runtime` containers.
+FROM joseki-harnesses
+
+RUN rm -rf /opt/joseki/.venv /opt/joseki/pyproject.toml /opt/joseki/uv.lock /etc/profile.d/joseki.sh
+COPY docker/joseki_terminus2.py /usr/local/bin/joseki-terminus2
+RUN printf '%s\n' \
+      '#!/usr/bin/env python3' \
+      'import json, os, sys, urllib.request' \
+      'act = "submit" if os.path.basename(sys.argv[0]).endswith("submit") else "test"' \
+      'base = os.environ.get("OPENAI_BASE_URL", "").rstrip("/")' \
+      'key = os.environ.get("OPENAI_API_KEY", "")' \
+      'seed = int(sys.argv[1]) if act == "test" and len(sys.argv) > 1 else 0' \
+      'body = json.dumps({"seed": seed} if act == "test" else {}).encode("utf-8")' \
+      'req = urllib.request.Request(f"{base}/joseki/{act}", data=body, headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"}, method="POST")' \
+      'with urllib.request.urlopen(req, timeout=3600) as resp:' \
+      '    data = json.loads(resp.read().decode("utf-8"))' \
+      'print(data.get("output") or data.get("message") or json.dumps(data))' \
+      'ok = data.get("ok") if act == "test" else data.get("passed")' \
+      'raise SystemExit(0 if ok else 1)' \
+      > /usr/local/bin/joseki-test \
+    && cp /usr/local/bin/joseki-test /usr/local/bin/joseki-submit \
+    && chmod 755 /usr/local/bin/joseki-terminus2 /usr/local/bin/joseki-test /usr/local/bin/joseki-submit
+ENV PATH="/usr/local/bin:/usr/bin:/bin"
+WORKDIR /workspace

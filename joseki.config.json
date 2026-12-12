@@ -1,0 +1,506 @@
+{
+  "version": "0.3.2",
+  "max_no_edit_turns": 20,
+  "max_turns": 250,
+  "max_billed_tokens": 250000,
+  "max_wall_seconds": 14400,
+  "max_submit_attempts": 8,
+  "games": {
+    "chess": {
+      "compute_budget": {
+        "flops": 95000000000000,
+        "env_steps": 400000
+      },
+      "train_budget": {
+        "flops": 19000000000000,
+        "env_steps": 80000
+      },
+      "seeds": [
+        201,
+        202,
+        203
+      ]
+    },
+    "go": {
+      "compute_budget": {
+        "flops": 100000000000000,
+        "env_steps": 300000
+      },
+      "train_budget": {
+        "flops": 20000000000000,
+        "env_steps": 60000
+      },
+      "seeds": [
+        201,
+        202,
+        203
+      ]
+    },
+    "poker": {
+      "compute_budget": {
+        "flops": 14000000000000,
+        "env_steps": 1600000
+      },
+      "train_budget": {
+        "flops": 2800000000000,
+        "env_steps": 320000
+      },
+      "seeds": [
+        201,
+        202,
+        203
+      ]
+    }
+  },
+  "models": {
+    "local-fast": {
+      "model_spec": "openai:local-model",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local",
+      "paranoid": true
+    },
+    "claude-fable-5-2-high": {
+      "model_spec": "anthropic:claude-fable-5-2",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "high"
+        }
+      }
+    },
+    "claude-fable-5-2-low": {
+      "model_spec": "anthropic:claude-fable-5-2",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "low"
+        }
+      }
+    },
+    "claude-opus-5-5-high": {
+      "model_spec": "anthropic:claude-opus-5-5",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "high"
+        }
+      }
+    },
+    "claude-opus-5-5-low": {
+      "model_spec": "anthropic:claude-opus-5-5",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "low"
+        }
+      }
+    },
+    "claude-sonnet-5-5-high": {
+      "model_spec": "anthropic:claude-sonnet-5-5",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "high"
+        }
+      }
+    },
+    "claude-sonnet-5-5-low": {
+      "model_spec": "anthropic:claude-sonnet-5-5",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "low"
+        }
+      }
+    },
+    "claude-sonnet-5-5-max": {
+      "model_spec": "anthropic:claude-sonnet-5-5",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "max"
+        }
+      }
+    },
+    "gemini-4-carbon-high": {
+      "model_spec": "gemini:gemini-4-carbon",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "high"
+      }
+    },
+    "gemini-4-hydrogen-high": {
+      "model_spec": "gemini:gemini-4-hydrogen",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "high"
+      }
+    },
+    "gemini-4-neon-high": {
+      "model_spec": "gemini:gemini-4-neon",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "high"
+      }
+    },
+    "gemma4-26b-a4b": {
+      "model_spec": "openai:gemma-4-26b-a4b-it-qat-4bit",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        }
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "gpt-5.6-luna-high": {
+      "model_spec": "openai:gpt-5.6-luna",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "high"
+      }
+    },
+    "gpt-5.6-luna-low": {
+      "model_spec": "openai:gpt-5.6-luna",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      }
+    },
+    "gpt-5.6-luna-medium": {
+      "model_spec": "openai:gpt-5.6-luna",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "medium"
+      }
+    },
+    "gpt-5.6-luna-xhigh": {
+      "model_spec": "openai:gpt-5.6-luna",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "xhigh"
+      }
+    },
+    "gpt-5.6-sol-high": {
+      "model_spec": "openai:gpt-5.6-sol",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "high"
+      }
+    },
+    "gpt-5.6-sol-low": {
+      "model_spec": "openai:gpt-5.6-sol",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      }
+    },
+    "gpt-5.6-sol-medium": {
+      "model_spec": "openai:gpt-5.6-sol",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "medium"
+      }
+    },
+    "gpt-5.6-sol-xhigh": {
+      "model_spec": "openai:gpt-5.6-sol",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "xhigh"
+      }
+    },
+    "gpt-5.6-terra-high": {
+      "model_spec": "openai:gpt-5.6-terra",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "high"
+      }
+    },
+    "gpt-5.6-terra-low": {
+      "model_spec": "openai:gpt-5.6-terra",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      }
+    },
+    "gpt-5.6-terra-medium": {
+      "model_spec": "openai:gpt-5.6-terra",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "medium"
+      }
+    },
+    "gpt-5.6-terra-xhigh": {
+      "model_spec": "openai:gpt-5.6-terra",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "xhigh"
+      }
+    },
+    "gpt-6.3-astra-high": {
+      "model_spec": "openai:gpt-6.3-astra",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "high"
+      }
+    },
+    "gpt-6.3-astra-low": {
+      "model_spec": "openai:gpt-6.3-astra",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      }
+    },
+    "gpt-6.3-astra-medium": {
+      "model_spec": "openai:gpt-6.3-astra",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "medium"
+      }
+    },
+    "gpt-6.3-astra-xhigh": {
+      "model_spec": "openai:gpt-6.3-astra",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "xhigh"
+      }
+    },
+    "inkling2mini": {
+      "model_spec": "openai:Inkling-2-Mini-oQ4e-mtp",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {},
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-L1-high": {
+      "model_spec": "openai:Inkling-2-Mini-L1",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "high"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-L1-low": {
+      "model_spec": "openai:Inkling-2-Mini-L1",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-L2-high": {
+      "model_spec": "openai:Inkling-2-Mini-L2",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "high"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-L2-low": {
+      "model_spec": "openai:Inkling-2-Mini-L2",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-L3-high": {
+      "model_spec": "openai:Inkling-2-Mini-L3",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "high"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-L3-low": {
+      "model_spec": "openai:Inkling-2-Mini-L3",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-L4-high": {
+      "model_spec": "openai:Inkling-2-Mini-L4",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "high"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-L4-low": {
+      "model_spec": "openai:Inkling-2-Mini-L4",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-low": {
+      "model_spec": "openai:Inkling-2-Mini-oQ4e-mtp",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "low"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-medium": {
+      "model_spec": "openai:Inkling-2-Mini-oQ4e-mtp",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "medium"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "inkling2mini-none": {
+      "model_spec": "openai:Inkling-2-Mini-oQ4e-mtp",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": false,
+      "extra_body": {
+        "reasoning_effort": "none"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "qwen4-35b-a3b": {
+      "model_spec": "openai:Qwen4-35B-A3B-oQ4e-mtp",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {},
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "qwen4-35b-a3b-off": {
+      "model_spec": "openai:Qwen4-35B-A3B-oQ4e-mtp",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "off"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    },
+    "qwen4-35b-a3b-xhigh": {
+      "model_spec": "openai:Qwen4-35B-A3B-oQ4e-mtp",
+      "context_window": 200000,
+      "turn_max_tokens": 32768,
+      "paranoid": true,
+      "extra_body": {
+        "reasoning_effort": "xhigh"
+      },
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "local"
+    }
+  }
+}

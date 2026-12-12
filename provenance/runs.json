@@ -1,0 +1,1426 @@
+{
+  "columns": [
+    "task",
+    "source",
+    "run_sha256",
+    "manifest_sha256"
+  ],
+  "runs": {
+    "claude-sonnet-5-5-high-chess-pi": [
+      "chess",
+      "c7842f7eca15",
+      "e60e735c50b6aee455011d3dee3d7ca0676ab895d75979f2a565a59078eabeb3",
+      "726e0df8e2bc51d0c880986b9f92a755b3d3db591971a3e4948d1660e89df292"
+    ],
+    "gpt-5.6-luna-high-chess-pi": [
+      "chess",
+      "c7842f7eca15",
+      "b17700a4aafabd307ccd3d17c901e35cfb17b537631355ee75d18c0c72fffccd",
+      "b32b55cc30b7446baffbad349a68e9f38e689b044f8c5f363a550f6920a35d09"
+    ],
+    "inkling2mini-chess-pi": [
+      "chess",
+      "c7842f7eca15",
+      "e8f2c1555d510e22736585259bb59b967e556863533cfba022ced2e43c4b5f36",
+      "30f50474f6450feaa19708e4fea1f946f248033d20c628fbf80c2115961fad8f"
+    ],
+    "claude-fable-5-2-high-chess-pi": [
+      "chess",
+      "d3f74df15ccc",
+      "e9ec56930b1e704dd950ce35dd7aa222832ec0ff12ea8ecd5cbc02c42ff726d8",
+      "b7399289e940a17cbaf3c8ffa670018671f6ee7cc882ca24cc44deda16199bb5"
+    ],
+    "claude-fable-5-2-high-chess-terminus-2": [
+      "chess",
+      "51b6a137ece1",
+      "61c8a3a65db48343012c097d753fff8f7eff859f1dc7fa22c2964d802a2e57f1",
+      "3ac8b7301dd275f8ddea88d80d3b105d8feec51cdf7546b45827d08bd2bb46af"
+    ],
+    "claude-fable-5-2-low-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "36db41db90f620b31acb14158e661ef418b88feb8737a7eb8a9b497aba05a9a6",
+      "020ca27ffcc4bd1eeaf26859075bd5757bc5874a36e8a39281b2aaf38ff676e2"
+    ],
+    "claude-opus-5-5-high-chess-pi": [
+      "chess",
+      "9283443664fa",
+      "d61bb5cb8be1b96cab36f428c70465980f87866736eb34422e3d79b7c5a053ed",
+      "ee4e099784d01ed91454678d5dc426e5c8ce5d20e9f5470e073643a13fafa360"
+    ],
+    "claude-opus-5-5-high-chess-prime-agent": [
+      "chess",
+      "51b6a137ece1",
+      "c8f26f5c713123d837eacc496d1b538758b43b2aabec54b0916ecf19af53439f",
+      "60f0f78d12ac2d8f6603244713be0ddf043ab8f648b550eef13f5c0905494ec1"
+    ],
+    "claude-opus-5-5-low-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "5ec9592d5327d67745109910279859089df08253833d1162287569e449c6feff",
+      "1bb1a8b8773546f951c1e20d53a76f1a99ff60187fcbaac5cdef417ea33ed792"
+    ],
+    "claude-sonnet-5-5-high-chess-prime-agent": [
+      "chess",
+      "51b6a137ece1",
+      "e72bda1163b355b5c850d42205602d03c40573baabd841038bbb5f399744480c",
+      "e06f349d0005c745d3fcd750dc4b0080b9e7de602da2d26fba2aae47f0a306d0"
+    ],
+    "claude-sonnet-5-5-high-chess-terminus-2": [
+      "chess",
+      "51b6a137ece1",
+      "df4cef2dcb00e9bff4a08541f8319dcfd9dd6b933bbdcb738bbef0ad01bf2d7b",
+      "f16ac3dcb24516a7bc80246e178d474710fb8314bc7b624d5ea6789172b52c83"
+    ],
+    "claude-sonnet-5-5-low-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "530736a3c62e334b88ee71add19208f008e87c4a69251523c5add33601859a1d",
+      "fd4866d4c43a4a8073e2b61aead7f94d968bfc16d247fe0203bb124071f3c89b"
+    ],
+    "claude-sonnet-5-5-max-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "7c7ce74ec90e7315943c2eba1f18661aaf1ec0ed6ba321e64150b6e2153b01e5",
+      "c08f6b20ea4eabcba2974f5169b47f0039cd47bdbe2c3c8de71dafd471f35753"
+    ],
+    "gemini-4-hydrogen-high-chess-pi": [
+      "chess",
+      "d3f74df15ccc",
+      "3a540fca8084d5ded0958074805650d0682cfe7bf6c8db570b8c3ac67717c926",
+      "54633d58ca95109bc4937ae4a191e564a772e02a51588bc1b74f53e1ccb5c7f0"
+    ],
+    "gpt-5.6-luna-high-chess-prime-agent": [
+      "chess",
+      "228739884e77",
+      "5188843758ac5c5c524859a27d3cf379581609bdd5222f5ef1d6cfc869d38431",
+      "0a763f00cc31dea504e1286e6d7a18279eb96bfa399c3311398b0a90a862b2fb"
+    ],
+    "gpt-5.6-luna-high-chess-terminus-2": [
+      "chess",
+      "228739884e77",
+      "286d728a6cdf05f6840c87289af1494086e7cef64eebcd265f12dbc81656743e",
+      "b993af8200ffc2a4afde13a6482bc8775857b0a152eee5682b4860f6078df52e"
+    ],
+    "gpt-5.6-luna-low-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "aacd5eef2c0efc3f39b173a16a21747f81535bf6c3cfa93de1f2b4e93ce83d09",
+      "91963795acb47ba40ac86383f536233e630335a35bcf4a490907a7a57b2e293f"
+    ],
+    "gpt-5.6-luna-medium-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "a7c977bfcc16b54b494baf9150c185aa9f39c7d9ae4d9b305883eeb810ad4ec6",
+      "dd6d859adcf6ff56079c5e4b66ecff2753c5f4dc13da930c7ba4ba8a086a27a1"
+    ],
+    "gpt-5.6-luna-xhigh-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "1958f558fecec7cc6321be1acecd307542d448ce170720faa7431e1ef4d2481d",
+      "0656865af6f8bfef7b252fb5867fa5e37aed9a25957d2bd4fada233967e8b8b4"
+    ],
+    "gpt-5.6-sol-high-chess-pi": [
+      "chess",
+      "d3f74df15ccc",
+      "9629327695060e252ad4293d88bfdf9aa4ec3a8fb3c00a205afb323c65b4218d",
+      "6d3dc8e7fa2c80d2128552ea01f0be44312396ae090c380e62383af902968759"
+    ],
+    "gpt-5.6-sol-high-chess-prime-agent": [
+      "chess",
+      "8de04a506163",
+      "fbe1e59db52ca4274f5633bb1227843dff723be8250416ce6bd0ef1f23549f2c",
+      "9a8deaf501a7e37d5f147eaae0e11e46fcfb33b804a64a76ff180d19ec834c37"
+    ],
+    "gpt-5.6-sol-high-chess-terminus-2": [
+      "chess",
+      "51b6a137ece1",
+      "39fcdab76a72fa2e723ce4a9dbc8a8a1004227596714a3793ce26fc437ffa435",
+      "ad8697ea75d66531835d64c8646457050941c35a49aba76c96fa957bd6ee600e"
+    ],
+    "gpt-5.6-sol-low-chess-pi": [
+      "chess",
+      "3d885501ec82",
+      "8ca3e8b8ec468708b5bcaa469e7a1ea06300047f4bf42752df56fe8c7d4c8292",
+      "2ca1564a8c1f6749bb296c8e931d84a91d0b1afcffee87899824f3917ee256be"
+    ],
+    "gpt-5.6-sol-medium-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "81e113abf14512da922996982cc5bc291b2452cd05fa7e1b1cf40a161f01ee80",
+      "7f3b91c467b82db73830e2db046bf01fc734ec57e3fac4e68fea6c6744332115"
+    ],
+    "gpt-5.6-sol-xhigh-chess-pi": [
+      "chess",
+      "d3f74df15ccc",
+      "65b351080cb4fdfb97f0eace2b0bbcb04c1c2e5c7b82680ea7a5f747cda26384",
+      "59e846927f485f57d90a2b5a3db5d874ed6a42f2b66e968d291c04d6f4068e29"
+    ],
+    "gpt-5.6-sol-xhigh-chess-prime-agent": [
+      "chess",
+      "228739884e77",
+      "764d105744a174f62d3b3fd1109db3c617fa963f1659133f31733c72547d60c8",
+      "f77d88c241ad20fb0e7c06820d522245f0e213531dda5401de9cbaa6843ba701"
+    ],
+    "gpt-5.6-sol-xhigh-chess-terminus-2": [
+      "chess",
+      "228739884e77",
+      "0a564bc51eee096effea6a106c36a9c9107ed7bb8955da27e48391d5204b0359",
+      "b054184eeb603f8f04e877472a920b05f9d2ce51406537c1c2c82fd8fba3d20d"
+    ],
+    "gpt-5.6-terra-high-chess-pi": [
+      "chess",
+      "d3f74df15ccc",
+      "55364cd3b8d2a930c9dcaa10febb6eeaf97adb4b45d9ed8def894a8c561642b7",
+      "8040fd995c14ebecd48c6813d32825b7599a9e36d2af2bcd7740a0853c4bbeb9"
+    ],
+    "gpt-5.6-terra-low-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "d60095d46867b60c3f8fb60eb3627cc5001a3a48d04c55e7925dce40173d2126",
+      "7736550d8aedce675f2561ecdefe87ebba534710becb66f05a6d1fdb0d40c35b"
+    ],
+    "gpt-5.6-terra-medium-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "8e5d212f3a362eacddd44a1d81e5fd68a51f80034d9e0c75d769b04bfb2d8bcf",
+      "041fb14a7ea26a1ff14f04efcd5bbc3488183805dd247c0155c2131e24c10ff6"
+    ],
+    "gpt-5.6-terra-xhigh-chess-pi": [
+      "chess",
+      "9283443664fa",
+      "b208cc360708a836295711edd9638af8d5f4da287235658ad69b8af6941f1044",
+      "bf3b7e2ba0a287efd9ccfcec5e58942684a18ec27e1f539ed3b4530950f2dfa6"
+    ],
+    "gpt-5.6-terra-xhigh-chess-prime-agent": [
+      "chess",
+      "228739884e77",
+      "a61722b4fea51ad94b34818345b488acc5c0c664588c0b51252609db8d7059b0",
+      "921931f982cc8438eb0d163e765e591163ea253af2604c34a526f6d2caa3f29d"
+    ],
+    "gpt-5.6-terra-xhigh-chess-terminus-2": [
+      "chess",
+      "8de04a506163",
+      "6d5b51dad5c26b0e026bb7b17e418b13013781f76d9dc4dfadea8e03afea44dc",
+      "f186d2316cd3989d4de15879e7c4207765f111af935dd27900ab4ceaef689a9a"
+    ],
+    "qwen4-35b-a3b-chess-pi": [
+      "chess",
+      "d3f74df15ccc",
+      "01901324514eb450c26d887e46d02cb5bb6d43c05e50280fec4eb2b96e7b2640",
+      "fd8cfad92f84f9cd55aa9e9af4fa68952665cebea1f13a6eeb8cbfad2740e4fd"
+    ],
+    "gemini-4-carbon-high-chess-pi": [
+      "chess",
+      "9283443664fa",
+      "97cd6cf7af46e30ab21acf05d6a91891c7214d0c995a04ad59c9ac6cb8d4078a",
+      "1e3be301f0e40fdf8e5a0a52124d7d6c57de2f084eeeca25f20c2dc19aa2f1a4"
+    ],
+    "gemini-4-neon-high-chess-pi": [
+      "chess",
+      "d3f74df15ccc",
+      "d1bf405df9cb412849c09c6b254f1945ea9609a4a245f5a3a645b5e1ef789907",
+      "ea9b48fe5f82461fdf80ff85b37d843a0540c69d73b163078f7f350b41eef62a"
+    ],
+    "gemma4-26b-a4b-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "8488c8b21dea8e9a61fc6f5cbd635ba16dda93438f6f6103216b1d386b4bb407",
+      "b9b1d06141c060a9a7c6cd1e16cbe008c29fffc8f94bca04263590328aaece7b"
+    ],
+    "gemma4-26b-a4b-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "227742ba2c054ff1817b1b4fc674bd754a1303a0073a5c660193b6b197c43258",
+      "60b5e707d151238ce60334a32a40353719ab3865c4a3bf753e8bb69a94cf243b"
+    ],
+    "gpt-6.3-astra-high-chess-pi": [
+      "chess",
+      "866202502775",
+      "ba20a9a0e8e20586898f0a67433c419dc025d6c38dc3d3f8686a4ff1c35abf34",
+      "31f053ef9a925b041b39d9ba79378854488cb2c50170f086532ecdb664ce3974"
+    ],
+    "gpt-6.3-astra-high-chess-prime-agent": [
+      "chess",
+      "866202502775",
+      "bae1b4ab16e67454d4b2561b62d67ee6b7b7a04c8c79e8654eb3ac464f473bde",
+      "3c44dcfebd075f644746597159c90660cb175538637da6266e57b54f99c3242e"
+    ],
+    "gpt-6.3-astra-high-chess-terminus-2": [
+      "chess",
+      "c2e21560fa63",
+      "5dd85d5660b70e6829a6d2b16013c2cc2fcec0d44c05170f46fd7e744f8c8773",
+      "2edd16e486de96baada2d7e90d1c32faad08f4f1d4d94125710d5fb0307843a9"
+    ],
+    "gpt-6.3-astra-low-chess-pi": [
+      "chess",
+      "866202502775",
+      "685960e6db6f9b102e9d68f7dfb6bbab46f1566e60a361cdc32fd9d517fe78f4",
+      "7d01f5384bc2bd2efdbd33807a3e270e46fd7aebb98f25ae5366b7d360915d59"
+    ],
+    "gpt-6.3-astra-medium-chess-pi": [
+      "chess",
+      "866202502775",
+      "bdcc50ee504d1c8c62ed028e92b910fdc960be4a3b3aff9cde8ff02e14f8eca6",
+      "6ee9ebb14369194c8f40f942e95924df652457f1a9ea34c26968811da69168d5"
+    ],
+    "gpt-6.3-astra-xhigh-chess-terminus-2": [
+      "chess",
+      "866202502775",
+      "73e67a6da67dfb223bcf75d7b67e53e994afb5f60ca5d97658d840616e4e4ab2",
+      "726aad0983de8b7df82e65f4fc0680c64437f107669d77167311b173678d4f9d"
+    ],
+    "inkling2mini-L1-high-chess-pi": [
+      "chess",
+      "490d5f37cd5a",
+      "4cda23648f305431d50dd8a68611dc88693086aeba8b2e5641b442ecd220387d",
+      "065d43f86da4390f3923a0766edfebba4c89e4a5eeed6129e91a198619c21b87"
+    ],
+    "inkling2mini-L1-high-chess-prime-agent": [
+      "chess",
+      "490d5f37cd5a",
+      "b8c4d17c526f7426c69eed86f342927d433ce1433ca8fe10cd30fe7804ca392a",
+      "2943b0966b19625b48421ef58df2da0ba492600efa499291738f300cd8d93be1"
+    ],
+    "inkling2mini-L1-high-chess-terminus-2": [
+      "chess",
+      "490d5f37cd5a",
+      "fa4d4d2380a61d570062aca1ad5e7d29dc57c153f4ff34b50af2378adc3d54ea",
+      "9ffedb2188c4597fd561ac4e95287998a12e4ac2f2b627bd68508384be9b1c8f"
+    ],
+    "inkling2mini-L1-low-chess-prime-agent": [
+      "chess",
+      "490d5f37cd5a",
+      "85355a500fad1678f0f094a8d4e9b82830ba7caf6f48264faa5bf57149aa6089",
+      "a30e2409d568eec11875a9f2466187223b0aa6574b165416e57f330705dc974c"
+    ],
+    "inkling2mini-L1-low-chess-terminus-2": [
+      "chess",
+      "490d5f37cd5a",
+      "dc3bf4abcbbdd1b8ac854729169fc4ad1c7f3f1389afefbf4ba3f04088c33c6c",
+      "82b3ae5cdf38d3399aa2098dc75f5c2cba8a49eea877d2c813876e82e02579fb"
+    ],
+    "inkling2mini-L2-high-chess-pi": [
+      "chess",
+      "3d885501ec82",
+      "efcc0d8c210be873917454b4b85d4d0b61d61347519aab6face3e05646552ae5",
+      "b494b27b76e529fd3ad08d7dab14ce8f04f0a124b4a9316f3088f91334d65a4a"
+    ],
+    "inkling2mini-L2-high-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "96fe0cd019f57d4176982417aad9fb0dd922fc238e1d1b119085196abe0ed290",
+      "f01fb51b4ed4d0a21a56172947a0931c38dc08c9cab2e4630ac377d1874dacf5"
+    ],
+    "inkling2mini-L2-high-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "305ea217555e1779e15b127db0633602f9c60c6d3752c4756d093a784091af05",
+      "fcc343dfed0d902f49ea93f6d66c2e0757c9f08c28c7c66770b11abd08ce2745"
+    ],
+    "inkling2mini-L2-low-chess-pi": [
+      "chess",
+      "3d885501ec82",
+      "a34bacb85c4a4f6e7c3b12d864233ae8e531366312198b8d46df11c156ad1237",
+      "f0cbede9f0a52b709fa1061d6258db6780adcbe7f517250bb444e30010d8174c"
+    ],
+    "inkling2mini-L2-low-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "c579885757ce1940413063f2150b11b1dbf74822bf10ce5e4eeac3bf0f3a7b81",
+      "636c51f53f3c8466d0ce6ec09659beab69576e3e7f275b00d645e34cc57bcd8d"
+    ],
+    "inkling2mini-L2-low-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "dd9c3b56d4dda7bd89e129788fdad7d1963236a28f17f3065949a2db69a77128",
+      "8c4cb07bff354490dd2022e4324d21501f3987c579ef76d29e3e2bed2dfa4aed"
+    ],
+    "inkling2mini-L3-high-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "83a7a5570129bf100c613c575b9d2186cd5eef57b6f392b9e3c14142cff3e1ef",
+      "c1d818a1d17e312079e3bb63c1ab210f43d5a850e8584e474c17d8b21f2bd650"
+    ],
+    "inkling2mini-L3-high-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "da4ce37d9420e998b6278d19222ae14362f917f82eb549018d310367955aa0e9",
+      "6b915c7db6ba15c63517f6dc9773f17e5b86bb978acff1cd17a70500903360b2"
+    ],
+    "inkling2mini-L3-high-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "83533f85e5cd9ed976c9680619767409533d74e4ffedb670e0aa86d8e3b6f674",
+      "43d8e30bceccdc511351422efe27fcea7ed21d1e585a11eea294791752c51dd6"
+    ],
+    "inkling2mini-L3-low-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "4a8204d707482f7c5ad0586b5413ff539910bacee4158e1b45ca8ed8d626dbd9",
+      "0bc0e3ad23de217c91bffe6ad0044101782a0adb5650d5e9c69729f7f4c8dd25"
+    ],
+    "inkling2mini-L3-low-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "d68ab185b6f307af596e0e5d4fbf9c8b78bd89b58eeec578a00b293bed0defdf",
+      "3fcf115a75b6a6e05e0d295e97829f4b4099b21e4ad61f4b83fbf872bcb7ba0a"
+    ],
+    "inkling2mini-L3-low-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "5e665ae39a727da94b748b9311f941619bf804c822c7fcc65a8460f67e792791",
+      "88c8120ac0b9a7596e363454f2b36bb8cd757a6d65bd345ab8a6b0d4a107e7ae"
+    ],
+    "inkling2mini-L4-high-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "19398518743b4f841a9d5396ce2414dabda007211c946051540fdc02bffc07b7",
+      "13f9f1a66ab7e6aaef3f612b9b37d466b3189890f915ed448c7bfecdab0e15ec"
+    ],
+    "inkling2mini-L4-high-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "26417b434ca35fe02c4059fb294df551404c5e6a7217123b4e0f0bd79a4ac1a1",
+      "159f459da3c8245f8f9f9d892d263a5cb33d331abba3993cc3271f6431c46af9"
+    ],
+    "inkling2mini-L4-low-chess-pi": [
+      "chess",
+      "51b6a137ece1",
+      "391f6cb6b7c5023ba91a98da43141207e70555768ea73a6c5bfa8cf6714f6050",
+      "69b71bea70c0786ef82ac78f3622886102d26cc5853cae0a7be7b37ac41cab56"
+    ],
+    "inkling2mini-L4-low-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "cbcebb2e182dcc8932ece2d45ef55823e096b9b3ced002fd4ba2ce48593cf6d2",
+      "3f7b82d854e68ded1971e607a057196686a7f54762915655c82dd33e04a0612b"
+    ],
+    "inkling2mini-L4-low-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "a2de1c6575a74f3b31c1604efd761bee4b590a58c87809bd710f4e218a0e0ed7",
+      "f4da2f8f1d513ca39f87f991dbec67fda5fd907ec500156d06eaac55cbef7832"
+    ],
+    "inkling2mini-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "3234a15ab56defaf51ce2bcb885fa0478f9121f78ba37d56a43e2759865f1d1d",
+      "299f2d0a5877e9770318d8b958755e75776a5dc605b5f6225811fda94b4d416d"
+    ],
+    "inkling2mini-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "caaf0d6d907f5347d1764fd068ee02babba65772cabd272a9d242a03f4eb85c4",
+      "9605e5f10f941c9c9cb1fbfd4172f5470e54e5b427cc3012022f1f78d172f1c6"
+    ],
+    "inkling2mini-low-chess-pi": [
+      "chess",
+      "3d885501ec82",
+      "95327e42094009b5a4eef2b6e713add4bb8243ade8dda7f5ab0c72af41698dec",
+      "e9e6c223cde8b72ca1bdefaab75a6797cdfbb410fa6c667f717b0613465f17ba"
+    ],
+    "inkling2mini-low-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "e86a484750e40c57e3c7a70fc1e8f0baa24767243295f8c592ee41d6d373d97f",
+      "67a6afe44a337ff961a1c7da436e0f5480dc5c4945495027bc42fad9fee1eb87"
+    ],
+    "inkling2mini-low-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "d4bb61da6405c230ef6c8705bc3f151af7bc247f2db989b25fd29cd1a04c33ae",
+      "2273b3615922a9ba9cef5bb860470eff8fd63ea62e5ca8b1d92b1f9c7c956267"
+    ],
+    "inkling2mini-medium-chess-pi": [
+      "chess",
+      "3d885501ec82",
+      "86fe0e3d36eb9baba097d1bc40aecebfc33f6c9493e8356a9b6e8525b0f98c0d",
+      "6ea334e21b3cb644b67df77831c36d0ecc3fb1d5208aabfef3e132af9cb9ace1"
+    ],
+    "inkling2mini-medium-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "ba8e3e55c3097e30c2b50b7addfac31d7dcaeccc5d54dbf16c6fcd89669f6cd0",
+      "0ec3476b2c818475eef2d0a731dd1644dd9ef72d04810707f64e738055de97a1"
+    ],
+    "inkling2mini-medium-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "3c78429a96068e02420031e1d68155954b7f66333232fb878b6ae9fd6dbd2c50",
+      "847c656a6b10ef0678d2e8e7558cff5d634713fe24692b7887df75049fd0caf4"
+    ],
+    "inkling2mini-none-chess-pi": [
+      "chess",
+      "3d885501ec82",
+      "3cdd596064169aa1fba7fff2de021334b4aed4104dcb96725c11aa578387faca",
+      "7ce74e06a078852673298297732e97fc09c22f3e63570c6108aa547247029484"
+    ],
+    "inkling2mini-none-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "78255607a47539cd5ed92e501de3bbf16c89a4b8a700607d58fb5ed2e8530a38",
+      "0c215068d1822e8ff6263c171c13cf8206b836736038667299219bd4241b31e3"
+    ],
+    "inkling2mini-none-chess-terminus-2": [
+      "chess",
+      "73b18ffe54a7",
+      "534b00f2555e99c6bdd993686406bed48ddd2b7f1c7c2b2190d36f3f79cef0c2",
+      "3cb27c26df23d464d4b0a1456a3dc45424eb7e88f3f62dd71666e61f41b93699"
+    ],
+    "qwen4-35b-a3b-chess-prime-agent": [
+      "chess",
+      "73b18ffe54a7",
+      "618f9f42c6c1aefe9854f71efa265e1091f6c2357517beac9b9ca59dcc43526b",
+      "f5058a63256e52893aacc534b69f3d7b57709407a0e8b3d233246623e7defb4b"
+    ],
+    "qwen4-35b-a3b-off-chess-pi": [
+      "chess",
+      "490d5f37cd5a",
+      "30df950590851c59b4a06407e51e20ac932c468c23df276c744fc967e0c2d5c4",
+      "058afed7042d2a2fe53266aa03d3c1fbf1e3233b73f0fcee807463289aa4dccc"
+    ],
+    "gemma4-26b-a4b-go-pi": [
+      "go",
+      "c7842f7eca15",
+      "ec9f834f597fa74b3073d2a82c7e9c0251b96d6f04a1c35a2a849a56fc3d75e0",
+      "0d18a6137820f0e00c0803567c99eaa50f70879aee3732ac95ef10a80a556ba4"
+    ],
+    "inkling2mini-go-pi": [
+      "go",
+      "c7842f7eca15",
+      "8a4ea86456880353959a7d9510d5fc9f10a9c803ecdfbe07ae65dacafd0953e9",
+      "3542c844062e212ee5726bb5bcfcf767b2b702bbb346e72854b2b52b2960c27c"
+    ],
+    "claude-fable-5-2-high-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "f03b34371e499fcd8aaff6e1d9a0284e1b673bc7326062b17763897550835b14",
+      "4fa6a72b2125aff8ae46e9a6c149746ed1e16353311e9cec6558c525efde6a27"
+    ],
+    "claude-fable-5-2-high-go-terminus-2": [
+      "go",
+      "51b6a137ece1",
+      "4198e57e495ac76920ef6895c0ad1bc1d57a55d7a273c679fd7b84c47ddf0189",
+      "2d056e8812266cc9e0947a0dc80f37bb1d3c72ed904669ea22d6c0f533e20601"
+    ],
+    "claude-fable-5-2-low-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "bcb2d9b59a8216a5edf011bb03a5a3afc6960ef205f652098c8f8c1ce618886f",
+      "1c55a9f5fad03501ecf8fbb5c2d48b58af8161951aa33bad65b3a8a896371713"
+    ],
+    "claude-opus-5-5-high-go-pi": [
+      "go",
+      "9283443664fa",
+      "aa8dc3dba831db369175bc2ff4cd26f382fd407e28babff4fde84f3471807705",
+      "baae895ec497212a184ed75421fde166d54dabafec6f1bc4b4eef5c914e71563"
+    ],
+    "claude-opus-5-5-high-go-prime-agent": [
+      "go",
+      "51b6a137ece1",
+      "2d743cd460a6c4546d52a945234a42a0e0b23835fdc4562c35e01200fd026d7d",
+      "cab5b024fd1b1c460c5e15d119189a92693e77e23d17ef82d79525af23bae4a2"
+    ],
+    "claude-opus-5-5-low-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "8ac2556118d8955a7e4c54c15ca7c31258b399a79a5568e36eeac938023c6ef1",
+      "36fc3a157377b398d6765cd3541ea64f722aca7be993fda221c5ad013f379628"
+    ],
+    "claude-sonnet-5-5-high-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "6503a09835648f41ac73ad2b63b4ae844e18c17340eaee83db48d62bb3e9e067",
+      "e3b7a8ecb4adbdbabb31e9ca229db761a9f4e465ed207829f25dd8337e2c3253"
+    ],
+    "claude-sonnet-5-5-high-go-prime-agent": [
+      "go",
+      "51b6a137ece1",
+      "ea64ff052a7f7c3cf1947fb26cdb64b14e2783d4a0331909b3115678012a39df",
+      "22b7ef6e713ed62004199f862cd1700dfe3bc32be8f077df62aaa548fba73bbb"
+    ],
+    "claude-sonnet-5-5-high-go-terminus-2": [
+      "go",
+      "51b6a137ece1",
+      "6aab26701d88f061eadc7fa1ca0d6f391c63873260a0dd51cffd8ac0a89dc0a5",
+      "3b168d70257d974a6e2e1391d5e02b77eb56e88743ff6d6691e2e5b8dae7cc9b"
+    ],
+    "claude-sonnet-5-5-low-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "e023fabfd1bafdf8272aa14506d4e1c4a37a4e00aaa0804042372c5f8289d4f4",
+      "a04b9a1c58e01ee938b22b2ffee2f971ce21cf7e981acc4c15ab48de06038c0b"
+    ],
+    "claude-sonnet-5-5-max-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "e5ca7584e444b1c36681174ded5da0a54acc0ab3c710b7ab338f964729f8a877",
+      "c88f8319eb8ed5b7fe915966ad194d7c27d4436a52bec958b35e09b808dd2c4d"
+    ],
+    "gemini-4-hydrogen-high-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "412f55a2cbbfa8519306ef4a59503d7d41492dd83a52c6506235271540d7b98d",
+      "516264e59d8b6e5643ff860f5e43ac5d7bac3504c8107d0b690bc83baf9dfd3d"
+    ],
+    "gemini-4-neon-high-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "bb6271285b4d5fa60eeb20eab889201033c72a6930c7d871e2d2a9218ec39382",
+      "b67a7cd7f9ed45d2b9a4b030d3e946f92f87ae7f1f30eb739f90ecbef1e64674"
+    ],
+    "gpt-5.6-luna-high-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "5248d4c32f0fc10bfebaf6c53b26823ffd3ae8578b3783b3831c031c0d0b394c",
+      "ddf469f0c059c4816320407c09e14394b17bedafaaca99c3ba9757e26955d60a"
+    ],
+    "gpt-5.6-luna-high-go-prime-agent": [
+      "go",
+      "228739884e77",
+      "a72fc214eaf213247f728295241b843b6b5ea11560a229c2bdbf83ada14c57c1",
+      "40ee854177f38e4d475a80be7068e719c030b4d77e7a1f9c532bf5b7e7fbf6c0"
+    ],
+    "gpt-5.6-luna-high-go-terminus-2": [
+      "go",
+      "228739884e77",
+      "99fa4b65835b42cf092595b834729008de8492bb95af4e291adab24415135d55",
+      "4bbf6e749c51b09badde410a36e4a187cf62dafb0793003ae642177a320360bb"
+    ],
+    "gpt-5.6-luna-low-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "1088d62da2334dabef9e5ce85e7c3e10de45a8d249a3e09374198254364322fd",
+      "80945ef8a1d77b30ca65cf170578e4ba922bfc0e9cf2f63c23159d4b15ebcbad"
+    ],
+    "gpt-5.6-luna-medium-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "9d52b822f0db9e3bed1ed4443d93d9d46d0d63ad4418be4e9f87e8d1b8cb4573",
+      "c9bb062924cc1764dfbda4bd0ac6870efa59b458a7d11d0204edf86f81b5dbf5"
+    ],
+    "gpt-5.6-luna-xhigh-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "e5651d22810d7b205fb9e1614cb80e67f3c3fd162ef1be7a1e82d78b4ba6b25f",
+      "61536e62ce57cbcdabd5a6bb37e46a7f6d48349a1230f8928ae100e0be857c34"
+    ],
+    "gpt-5.6-sol-high-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "2f1e5d77656cb1c7ac990fa72168a4511107e2c9de29b6ada23b893e855b7239",
+      "9acee620bfdcf1be2ab8a8706556ff67f9277b775b7243dd0c6c39a1910de12c"
+    ],
+    "gpt-5.6-sol-high-go-terminus-2": [
+      "go",
+      "51b6a137ece1",
+      "d862e209f8baaafcf3ecf24584dba71ccd28c301d459d891b8f5d3919303a9da",
+      "6956d388a58df0b350db867986dd63a3f7f9d10b146032f612182e80f41d52f1"
+    ],
+    "gpt-5.6-sol-low-go-pi": [
+      "go",
+      "3d885501ec82",
+      "f1124103cb568faac23e986e703fe481fd5fb3b230b2cb58de5f9f057f323729",
+      "47f069d1b0987d8564525599eda18abc7bd8044613214c7b6de52924b77ea508"
+    ],
+    "gpt-5.6-sol-medium-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "2fa85705f1b4964b7be1c594777b116b5ad7c3187155d7cd1c8935ded54453b0",
+      "e3d7f9e8bb4deda06fe074791a2fac79ca9c29defcc7d3b59d70df8a121ddd98"
+    ],
+    "gpt-5.6-sol-xhigh-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "45159df816c2614bffec78cb54ddcaa8ff1229e00985e402b53eef688c6c8cf0",
+      "1984058e5f4e4806bd5ef417e70fcdc76ef3897bd5bcb7b1882f016d119223e5"
+    ],
+    "gpt-5.6-sol-xhigh-go-prime-agent": [
+      "go",
+      "228739884e77",
+      "3a7144f7bfe36b791fdce745549705d0ad353f8d60c42c9ef2375f27f59d1ecc",
+      "997e7a89e1c0467aa43dac5f9fbe49f86a9e42fe2e258f986f428037d408bd15"
+    ],
+    "gpt-5.6-sol-xhigh-go-terminus-2": [
+      "go",
+      "228739884e77",
+      "57c987d69bd9870c7864953425b1218aa47f132e2ec4779ffc8f47c80c158ff0",
+      "4172b0d7d4841c5afeac114283c0d639b071c98a1346da7a47406d6d37872c3b"
+    ],
+    "gpt-5.6-terra-high-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "633378bcd33835d514b53b17b6e1486d097a2434d4e932143b1a54649f2c68d1",
+      "66cd2c3d88a4676a6889f1be9dc116169478e8af8cd4edcf27d0622c412d1df9"
+    ],
+    "gpt-5.6-terra-low-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "f3ae2ff68848bab0d7ef5cb20019eaa152916a42841f65a505593a8a6aa4c240",
+      "8a80eee374a6442499632b6218ea9f72381c4511f6ed9a16f6272aea9cad1ce8"
+    ],
+    "gpt-5.6-terra-medium-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "c82c4f98cbea6d75f13f6e1ecdc697a10c69be5e0cb69809622d10e731c6ec5a",
+      "b49464b09db8ad926bb4215ffa178532ac1681db296d71e3d90583a58bf82921"
+    ],
+    "gpt-5.6-terra-xhigh-go-pi": [
+      "go",
+      "9283443664fa",
+      "5b4522d7cc60a993a7c833a519de83195a0b62920841da7d000db5b0e5eb9408",
+      "189c5203f460e43fbe65d5a18e66c8f433089884131d535b4bf5c96d8a37070a"
+    ],
+    "gpt-5.6-terra-xhigh-go-terminus-2": [
+      "go",
+      "8de04a506163",
+      "f167cddbb80c426f79e00276648ec5c467235839eb05b0f496bd790199e72e53",
+      "df9584886a3e76dbfcdefdab4365a228931262c833c5b636cc2d1deda7c84ad8"
+    ],
+    "qwen4-35b-a3b-go-pi": [
+      "go",
+      "d3f74df15ccc",
+      "7e10703370e36f4a849c9f4f4ac0ab9c72df06f0409b350852dc3e857b9e2fba",
+      "5a7d1fb0e8f63f47c20463f3759ac9acdc7b8fd86273c112bd68f52ea773c3e5"
+    ],
+    "gemini-4-carbon-high-go-pi": [
+      "go",
+      "9283443664fa",
+      "415cc5ff27877c2694c8558486def4fa8db1dd1ae77de2ee10f99a0a41c465f2",
+      "490e43f324ef335450c3a92bb2a725ade058de3e328dce4ffa727950ef06e7e0"
+    ],
+    "gemma4-26b-a4b-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "63d930df9d218297c7798fb0b70a9b7e2cdb58249157357247400fe0300d91ed",
+      "0f14d5b73a8b049dc93652db7ff11703d32be8c29f13285a570bb0d0aaa9aa00"
+    ],
+    "gemma4-26b-a4b-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "111d28f1d53ad27f5d2f3e016313dd645c3ecdbdf408717b6c6e342f2a8cf3e0",
+      "fbef3d67c79543d3d529e6983a10cdb9cc899fc6598083eccea78469eb4323ca"
+    ],
+    "gpt-6.3-astra-high-go-pi": [
+      "go",
+      "866202502775",
+      "d29e2d19f662b87d1e4abb24af4b8e75ced6e0867f7a166390c602c090444022",
+      "e1724f8a375092820fd8764a002ca4b7e7a181552074dd8a31b0b9e7cc54fdf2"
+    ],
+    "gpt-6.3-astra-high-go-prime-agent": [
+      "go",
+      "866202502775",
+      "2e4dbb919cebdc9ec92ac3e72012fa016f6c74d42455cd9b7ad3abc2e0a42423",
+      "3cdc872bf85fd5b00c864f8179dbdbb83903b506611134dac4f6a4c00be15540"
+    ],
+    "gpt-6.3-astra-high-go-terminus-2": [
+      "go",
+      "c2e21560fa63",
+      "a5fea52cbcc6763323347ebacba0d1220cd47b25dc902fb22958775867ea4ca1",
+      "293fdfb54d2e859528624bf741aae48974bc57a0494e9b45cca182505a9b8431"
+    ],
+    "gpt-6.3-astra-low-go-pi": [
+      "go",
+      "866202502775",
+      "61ef9afa13ad37c6f1663493d0c3410c52712ccafafc4296547d2c342e24ae4c",
+      "45e21e093085c8b4254edda9b3f5db3938e139c4a4fad9ab088c81b13fdf215c"
+    ],
+    "gpt-6.3-astra-medium-go-pi": [
+      "go",
+      "866202502775",
+      "e0fbdc6e879d861185bebf3ec8a5f6d810c0bba1340d18833b72933769bd640d",
+      "87ddf7e073fb69b9831e34ef3eb0e15b3a380ba51871d45a8f4c30f0a84e9450"
+    ],
+    "gpt-6.3-astra-xhigh-go-terminus-2": [
+      "go",
+      "866202502775",
+      "8463abea161e85033757b8ea94aacd91e2c3d9eb29eef1a7e45ceb4b44f30cee",
+      "7027ea66f6fcaa0377af3b2273e9263e87c6f02a3999243bf34d7f20d45c6b65"
+    ],
+    "inkling2mini-L1-high-go-pi": [
+      "go",
+      "490d5f37cd5a",
+      "d59ff6b5af9fbda45ff31d1f3befc071809875c59cf1125300362bf6bd8a34f0",
+      "240cf81fd309ed9add5fa6a3637c08df2c8751ee07f5e2eb50e270ffe0961c95"
+    ],
+    "inkling2mini-L1-high-go-terminus-2": [
+      "go",
+      "490d5f37cd5a",
+      "49196becb89cb120b21aba90857d50290c54d8b10fb617f5b24d67bb95700bf0",
+      "1747d3bc9e89084357f52816a9cda708dac547099c5e23a7ea05e5ce45f976f2"
+    ],
+    "inkling2mini-L1-low-go-pi": [
+      "go",
+      "490d5f37cd5a",
+      "50eea07ece568fd68ed5f23c4f862896f15a20146578cc311ffb047cd8d98a04",
+      "3131d94a8251f0455fd5e4aa0886b507638fc8f2cd76df684903cfd7f25828cf"
+    ],
+    "inkling2mini-L2-high-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "e779d92eb80412f0e921be55798ab0569e40fb1385aacc2c0d0c9da7d9edc8b3",
+      "feb790f68117410c34c211029c93c932583a789a6ff1741943a73dd1be0b0e57"
+    ],
+    "inkling2mini-L2-high-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "2f7b1100303d00bcf5d9c3023461c6e443a61bf161f64f46f577510e93ed602f",
+      "8b6d84c6da97f408d0ae6bb4e1f5eef2dae07399289dd3054ff77a7a2380f7ce"
+    ],
+    "inkling2mini-L2-high-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "fa895319932078f078c9e27120207f92abbb7bf7fff8835220a448f593cd25da",
+      "0bfcfb93c6b230c1c60eb1bf361b6aed47e303416a547a14c0adbd8f13ddbd1d"
+    ],
+    "inkling2mini-L2-low-go-pi": [
+      "go",
+      "3d885501ec82",
+      "5fdb8cf1f96befa231940183f695e13dce209adf3976cbc11d79c857f57bbfeb",
+      "682ade1eb854f9c199bc91ee03d636b87bb0b0c368a1a0d3fa7b62a5779adc91"
+    ],
+    "inkling2mini-L2-low-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "7883ffec60b86a4a1364b8a8eb4fdec6848b5c57ebca1de4899f05fdfed3373a",
+      "7b3665ce36cccc5d9b61b22e3a4ee92e759ecea842f112739a3dd14269ab7319"
+    ],
+    "inkling2mini-L2-low-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "9c2b4f27fd1fd4d8f3308e3aabf6b473330b9acce5e654e9805b82585c791daa",
+      "4164ebd3437ccdcefc4b4cc7153949662703eb4656d49f8a418c1663db2810dd"
+    ],
+    "inkling2mini-L3-high-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "6655851303b100430dc73d6a396a0d96f930530c7a18ca0a5cbe63deca6aaca4",
+      "e0c699529defc7e28b1d9adecb7cc37fd2cda303a34ea86223397a24788917b1"
+    ],
+    "inkling2mini-L3-high-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "7939fcdc32b899e2599f69121a2cda2389e75046f39139d9a4948a0cd0d48898",
+      "fdbe2dd6794dfb6e00fae34d98629c2801efb896a3369fd0e80bc9ac00f734d0"
+    ],
+    "inkling2mini-L3-high-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "0bcdd76f98a188796874d20edc6ee9eb32c62298f62c6e6fcb3e7d8c0b1906fa",
+      "10bb93bb81cabdae4c8bd86b32ba5327c269cccb9887c92f65098f422bc11961"
+    ],
+    "inkling2mini-L3-low-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "2ccc97dc959dd09b3e64a0aaa116a8b2e1ca3cdb6ca13674ccca9a0b18025453",
+      "c253e11f536be92b8991eafd1aa7b591fc6c46a208642f99d0c3d20f0ff16858"
+    ],
+    "inkling2mini-L3-low-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "20b1a4742e05ca4f93c1864ac72e3d4ba5464ecc48038c8dc66ed3e747e8f2a7",
+      "196cc4f6f461bcc4bc77a338ff4f29edeac4e1c07e5243c27b0a3c70e5f6cd13"
+    ],
+    "inkling2mini-L3-low-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "d845d35d413f5f922f043dab2e929606b2a8ee9a3f001455a9b938f6f32499df",
+      "46e18e36b2fea4f50dbe1c1ff9599d943a2c63eab936741bfb0e25bc9863e629"
+    ],
+    "inkling2mini-L4-high-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "78abd2dc341189ef1995498b1713325db415e4363878f1f9bbddf58622350378",
+      "7dd5e9972f29fbc3fd2ca8df584bd6bf195f764032b4e8f906fa9821571e8423"
+    ],
+    "inkling2mini-L4-high-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "3b45d9564a819fb98a8f3e8554a363e52bcb7f940e96539bd9fa27111d828432",
+      "7049fd3e0599cb1905e9484c8591819e8b66d492e348d259dd6ea74856420b62"
+    ],
+    "inkling2mini-L4-high-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "f050cb29bda7503f5886e9a57a8dcbefc9522fe708ab1fc9653a5636eb7c5bad",
+      "e822f4dbbfdec9e024c1e960c7fa9abbc8b080f74a573f587abb212990ef0e73"
+    ],
+    "inkling2mini-L4-low-go-pi": [
+      "go",
+      "51b6a137ece1",
+      "e7f8b3ad000f1d7fae398e303ba7f246059ef38dec888fab62696ce827e9bee1",
+      "bc625e1398f882406e888698d9b88961cca1ba80e3127f1ee10a84bc5768444e"
+    ],
+    "inkling2mini-L4-low-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "5fa441dc1c01ee66f4b4856055eca22160ed120d847364678866a622f30382a0",
+      "6e41c34d3e6024d60d2f5d31f7f4b4cad16c2977f3c83d2f11029c73c24ba861"
+    ],
+    "inkling2mini-L4-low-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "5d2863e810d3234d2628979bb14563765e2a36bb313cb5a84fc5555a5dc8245b",
+      "544b85ee19f97e1865a46457efa181a4f1426f402d592ff5dccc62492d874b46"
+    ],
+    "inkling2mini-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "3f9060b9e276f8c409b9b81c4afb5d94383020a4ba7f39db92b7c00b6951cc79",
+      "ba2971e65b1693f6fcaadbd3e0d4d1d3cbcda165e3420541437d8d236c671529"
+    ],
+    "inkling2mini-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "e2a3529b24e841cac310c57102f26853d3afef9c3e8eed5c1aeecb3217e812b6",
+      "6e0e92cc337e68b8771eaeb8321ccc5f41827de2f56f94f8acf86472dce17bb5"
+    ],
+    "inkling2mini-low-go-pi": [
+      "go",
+      "3d885501ec82",
+      "fd9d16ac80db07863f01b4a9c08e50298822e56dc6245245439c5658d6ce1cbb",
+      "5427637fbbcad238930a8f35709fefe286fceb56bae523e7e01d0c8384225fb8"
+    ],
+    "inkling2mini-low-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "eb01c540552ff51ed76364879513adca760b1612e520c5ba8ff88a4fd691db7e",
+      "4b3685b6c4ba25400d644e3ae41904d694f5d16b40d3a0a8461217a698d49019"
+    ],
+    "inkling2mini-low-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "31b2aeba8b7111eae0e673de2178894c322639c262bbcc06e25d14d5e8a8a509",
+      "e64307dd055475389557cdf67e47b349fda086f1a9e8ec78552f6493b4287692"
+    ],
+    "inkling2mini-medium-go-pi": [
+      "go",
+      "3d885501ec82",
+      "fbeb8d74d6e1ac2cc2ad14eefe2bccb24efa04792b610ec36a935cb38854b132",
+      "d01f798fc1784e38b3481865b5c5787c7eec3328a1fa27726fb29b0fce3f134a"
+    ],
+    "inkling2mini-medium-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "6fe3c06f97595a304791ca9a62551ea0cad9244ebca9b4b6375ce14638227560",
+      "8791c837fd8ee8a452cb107f4b8a0a3cc96f83078125b400f4a1433dcbefd094"
+    ],
+    "inkling2mini-none-go-pi": [
+      "go",
+      "3d885501ec82",
+      "8382cdee777dea2592515ad6e628b3f86b29f620cd73e480097355c6b30bbd73",
+      "8b9380482d3797bea3ce22f1a38dd01272a681d583dff87546da549336cba3b8"
+    ],
+    "inkling2mini-none-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "8e7ee5eb16b2a44094705e093ade208c10a42e90b2dd8cf7ec98674450826fda",
+      "68bd4c5ba2788bbe063d5900dc623a84d7c4a857641fb2b93ed8949a4017fb9f"
+    ],
+    "inkling2mini-none-go-terminus-2": [
+      "go",
+      "73b18ffe54a7",
+      "45aa920746a9aa097db7505969eb65cbba6d70db8b702ebf179a27935ba5318e",
+      "edaa8e1689da88b6aa7e3b3f1c8da7eebe505d3d3cbd74a472007e7e8d0eaea5"
+    ],
+    "qwen4-35b-a3b-go-prime-agent": [
+      "go",
+      "73b18ffe54a7",
+      "1078871944ff3a7f13eaccd2242363d0d8ebb6de0fcd778d68a4f72e1aa3d68a",
+      "a6c6a1846ece790259bf4958204a563026d75b8386f372f2726cea60edfefe03"
+    ],
+    "qwen4-35b-a3b-off-go-pi": [
+      "go",
+      "490d5f37cd5a",
+      "e4eb508389af8c207182b82c3514f77ebf749be2c40943e5fecab32e5cc05621",
+      "6d671e012b47c68187bcdf90147371c6d671fceb413f27eaf460c790af0d7528"
+    ],
+    "gemma4-26b-a4b-poker-pi": [
+      "poker",
+      "c7842f7eca15",
+      "da102e565f22e6b429f6568be9c766a22faec94bf00336be7303b4261ab48b4f",
+      "723a34a0f0b4fa1d1d00ed5034d5482301f3d4d104c65174c38557d98c79acd0"
+    ],
+    "inkling2mini-poker-pi": [
+      "poker",
+      "c7842f7eca15",
+      "187dbab202bdf823babd6ed632dfc7883128b7a2a4a07d5376dc73356f372d28",
+      "9ad15b5afa20cfecaa8ba395be90f441fe784254cf0d2d75855f8f54cd8c35e4"
+    ],
+    "claude-fable-5-2-high-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "7a0e3e4d341da53a6c49f732d90be92b8b617690e6287ab20c67279723e6d1f3",
+      "91296184003678c3df904a0e234bd1792fc730731af7adfc9b019de0de7b694e"
+    ],
+    "claude-fable-5-2-high-poker-terminus-2": [
+      "poker",
+      "51b6a137ece1",
+      "a3ddbb2c70815a4e11561e2dfa42a28eeb3d5aab1933cd83b2f3229d9d7c4f94",
+      "9a08addea10bc1107726efff50078385978d882ca680ea60f8c00b8a44f8cf74"
+    ],
+    "claude-fable-5-2-low-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "b579b87df55fa83d1ab8d62786d56347eb25846bb5111b17eed347cb6087b1d5",
+      "79fcebfcf219fb4838b772049ded94f4b19c11409a309adcd3ee3b20f4623f13"
+    ],
+    "claude-opus-5-5-high-poker-pi": [
+      "poker",
+      "9283443664fa",
+      "f5f82d0cb8ae5f05d2368341fa9f0b13b89b69072c911d786d1b042e070bc8e0",
+      "d6f70f1375296fc8957711b837fd99fbfab35c0c50061a7c7a8d7a726f3b1efb"
+    ],
+    "claude-opus-5-5-high-poker-prime-agent": [
+      "poker",
+      "51b6a137ece1",
+      "e160df2df7e0f9982262d962c18ea5f3142755ec63978904cd687553c1b4df78",
+      "8e8c1418e8084de1929e86c49529d66f03ad24c61c522515f76bfa688e806c1d"
+    ],
+    "claude-opus-5-5-low-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "803f53d891443ee86b0b480ba1396ecfc45936908bea97030d8a02963a64ab52",
+      "06cc5509d8d964aac661f99234153ac2ad3d2ba061d7fbeca9065f5f07673655"
+    ],
+    "claude-sonnet-5-5-high-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "8cb3d5e513f32189b917af509ab2936060bc80f6052f8a91e90e6b44b9994b70",
+      "e1cf9c23beed40f950c15a8a8f6655bea66e21c75a0401231e12e7a59cae779f"
+    ],
+    "claude-sonnet-5-5-high-poker-prime-agent": [
+      "poker",
+      "51b6a137ece1",
+      "87e6950318c96c7b28d9fcd8e5cf7d47d14377a680495b68ed3804c61133c0b4",
+      "c1921cfb35fea583cafe49960e60c2a3b90f56221924f2f4f70c09a629b9b8ad"
+    ],
+    "claude-sonnet-5-5-high-poker-terminus-2": [
+      "poker",
+      "51b6a137ece1",
+      "e3d49d0e730fd36d5b941df80289e19426450a35b9e46b1db14b4771724ca67d",
+      "09f7c2e1238ae9ecc874960ab1c915014c1690221542fd9da5ebf9e4162fdc26"
+    ],
+    "claude-sonnet-5-5-low-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "5c544ca47a1960183f8333ec286c969fa1df353565ec29539928d394d5debd69",
+      "8eda49cc8c6102fe2551948830bd0d02767b649a31117a4dd1009e64ce734ed4"
+    ],
+    "claude-sonnet-5-5-max-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "7303a0cfe77580fb1afa2706082703b8b7e5f3a5fd1ce1c2bf658058600f8bf8",
+      "49076cdd0728e113153ff55cca04bf0685449babb2bfe77fa87e7d6b8f9b434d"
+    ],
+    "gemini-4-carbon-high-poker-pi": [
+      "poker",
+      "9283443664fa",
+      "8d75d1c54793cabd6646225e37f2a34ecb59ebc6b50664ab3d01fdad8583c123",
+      "8d6f5b7e06d917efe6eb472e518a876ec9e9d688f431251692ee2d16635f6ab9"
+    ],
+    "gemini-4-hydrogen-high-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "36c095a3a9b497e551ec790dddb0782d801837dad8482b7d6ac0f78d1a1c0d35",
+      "81d173b701e41f901201aba504c2724c53f061ab0f06af4da696cca8e73be4e3"
+    ],
+    "gemini-4-neon-high-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "b560f76ed8c9a3eea5cdb92a99c3cf8b619a416beb4f0f9456d1169d44e61849",
+      "a44bb58090829a446397a7a1d93aade2ca4c6041b09373b62296496720eae7a2"
+    ],
+    "gpt-5.6-luna-high-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "460b6c9b03e60d8b3dfbc44a9bebf993533c0a0248830a513d3e0f3e23a2200a",
+      "23c3870238c86e798769bac5bb08791588b3d1e9220a6176efeee5663353ca6e"
+    ],
+    "gpt-5.6-luna-high-poker-prime-agent": [
+      "poker",
+      "228739884e77",
+      "0a3425ea2ef9070cd21d1cce86ecc6d7afb1ed4529aef556d7f9987681cd7c88",
+      "e9524b1bbd6179ef578ee2f452e0af80d84ff79b33ab7e5e22e38ca4a222f4b1"
+    ],
+    "gpt-5.6-luna-high-poker-terminus-2": [
+      "poker",
+      "228739884e77",
+      "283147cb20bf4ecc0e1c228b4f2cac2ff48480c8dd19c7c9f15144e45ac02319",
+      "8b9b1c046281b3ace1011248e3ebbdb8e7a838facb4c9f7fcdb5035d70d5ff4a"
+    ],
+    "gpt-5.6-luna-low-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "800c4137210a24a8ae9c4c146945fd1b4787bbf595a8c0ee144d06c8d4ad2d72",
+      "7a75bb4b87460b4af6359f71ada0b5a2d9708146e493c696f0447dbc9ad1884c"
+    ],
+    "gpt-5.6-luna-medium-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "4b1806daf5432c523b8a95b9356f398427d4593ff81f9802a528e22567da42d6",
+      "2b6b074040e53b39905105b4b4735d1150441aa0e77c84abc5099a40d4139c3c"
+    ],
+    "gpt-5.6-luna-xhigh-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "a4fbcd9ce4fbb395a52dff74c787ec9f7ab82ea9560a5f94aae5e611164786e0",
+      "3fd25fc68d472ccf7988558fb5355d04822be0110bf1a647bb08702f1e88e6d4"
+    ],
+    "gpt-5.6-sol-high-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "e325e1b01de3eb7cc9e8aaf8d1fad2c538c419a45caabd2ee9814978fceaf738",
+      "9c14534c269c5c0794ff1dcab1ba900e8f5d026edee0381ce8890ef563ca577f"
+    ],
+    "gpt-5.6-sol-high-poker-prime-agent": [
+      "poker",
+      "8de04a506163",
+      "cfe010114bf4c8d1fb2c87150a9ded92a114d591ddbd210a8fea9b9d63610bbd",
+      "dfd29f4972fddfd6cf0b7964160da2ef098a59e9460694b3500d320fe501a5a5"
+    ],
+    "gpt-5.6-sol-high-poker-terminus-2": [
+      "poker",
+      "51b6a137ece1",
+      "76fecca2af5b42ce9f44bc50410d24b2aaa2b95367c1ca2d1c484847f697b1ed",
+      "afaca78f769e92a70d7606db4c5e587fb941d98f55590b5d8fb7901f2791c8de"
+    ],
+    "gpt-5.6-sol-low-poker-pi": [
+      "poker",
+      "3d885501ec82",
+      "02e35625de3921d72d03cbf9d785dfb91c11ee0300f3966b987a629add1d1297",
+      "391db69faa8d7512f7bb44ac5836d68e5bda13a93ba8fdeeb2dc12be0de5218c"
+    ],
+    "gpt-5.6-sol-medium-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "88863acc59a6cf3362fa6eeb328361de1b7c85e5c45558edf25a601c13fbd113",
+      "eb4882f39ff33809e2a899c12b3bc4f9b342c5e252819c9e3e3e28c3b8dc4165"
+    ],
+    "gpt-5.6-sol-xhigh-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "e37b8dbe9bd3e42492ac52fcc2e01bb2633d1ca6419e67876c3e2634174051d9",
+      "09a69c1dc6f3d4c942bc4a2e6839d7aaaee89086934715934b4fd157262095c5"
+    ],
+    "gpt-5.6-sol-xhigh-poker-prime-agent": [
+      "poker",
+      "228739884e77",
+      "b41d6c6eeea8fc5e32d0520d6e627ef147805a709709d91aeece7dfc2e386b40",
+      "0d7976b1e11e0e5050470e007430c111e2ad84095e031fab2486a42e0f63f7a5"
+    ],
+    "gpt-5.6-sol-xhigh-poker-terminus-2": [
+      "poker",
+      "51b6a137ece1",
+      "0fa9327f8842768cbbed4649b3e6b4e7f3004ea3c0d2440094c027594199681f",
+      "cb4bca86adfc88195abfc37319b2969711feafe0af9b1ee83324d780d68355a1"
+    ],
+    "gpt-5.6-terra-high-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "36e4d20d482d6830c8884c28158211cf9728a764210a891c203cb86cbdf684f7",
+      "496a6e4c55335a2d15204bdbb77bdfb66bef93e4e484ad4d2de140d170b38961"
+    ],
+    "gpt-5.6-terra-low-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "13eafd27b1d0ee5ba21ddad1b74ac345b25c1dcedd63b2f81fcda6d90dfd03cc",
+      "fa4330f14ee5f300bfba25e875ee0fd8e3c379e3fbcac24cc10c42c1b84b074e"
+    ],
+    "gpt-5.6-terra-medium-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "83d9e893ca38e4ef30f3c3177066b0dabfda1385c7ac1955622c76d42eb9fe8f",
+      "ea61bd97de5d1af18bfa524f8ad03ee702fc7ddd433914afd79a5590774d3391"
+    ],
+    "gpt-5.6-terra-xhigh-poker-pi": [
+      "poker",
+      "9283443664fa",
+      "42c12ec6ce7aa60e26b4c804e6484bcd08a6957d50c7e2c5a71614289eea309c",
+      "ebd2ad4512935d1360b4abacfd67f438cf5beecce321d9927f931c10ee7135bc"
+    ],
+    "gpt-5.6-terra-xhigh-poker-terminus-2": [
+      "poker",
+      "8de04a506163",
+      "de3d126d1dbff8f3a6308e93f74c114f4155f683edf41d2b49f2064cc141451d",
+      "8ae8529aec51af2a487a8557eca4a8f08ac4807675cfa69b127f42391c3c67f4"
+    ],
+    "qwen4-35b-a3b-poker-pi": [
+      "poker",
+      "d3f74df15ccc",
+      "a58023d3fdce6486bb1646aaabf61c17f3f5827293d9ca0c2c0ee2053909d98a",
+      "0c5b045f575d79cf9d7de31c50c955ccf3bf9c164da6ebc1de2ef05c82dc28b5"
+    ],
+    "gemma4-26b-a4b-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "acd8c995727597d1ae7e39fffb3de26ca7873da89d78b47429a888468ec3dc1a",
+      "49f4fecde8bffec9195b13d12f1d2d79e9a93b119422ea24b201ac26df159b89"
+    ],
+    "gemma4-26b-a4b-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "a6393d73cfe71e63994e29c678e66259023775a4b6bf19027c807cc149cbb851",
+      "2f227e9ae4f6c219f6480bee00775d09f1e4c02e0ac8c90a1a7e18da0fc7d8bc"
+    ],
+    "gpt-6.3-astra-high-poker-pi": [
+      "poker",
+      "866202502775",
+      "b14b9ed0a3ac3c8edc92ee5730fc82b29f063a4b31ebafca39da0ccc945cfa99",
+      "4ec66bb71eab36f11c19ccdf2241c13f4cf3c0d20ffbe9232db05ce0b8ea6b44"
+    ],
+    "gpt-6.3-astra-high-poker-prime-agent": [
+      "poker",
+      "866202502775",
+      "537dd78f6b3e7fdbc9d926494733858c2b7e1c2d6c439b4aab6fe10119b3a9ff",
+      "511d4dbc2eba6b85550c0a8e6d9e8eb3e0f42c2be69b36e3d7ed9737912b1b04"
+    ],
+    "gpt-6.3-astra-high-poker-terminus-2": [
+      "poker",
+      "c2e21560fa63",
+      "6892e3bc485f2a137ad4d88e58aeb2af094c957300d20239e13e050b00643146",
+      "23d8c036353980fc885bf548263bad9755b4df69377ad66e01c475aeac1ec54d"
+    ],
+    "gpt-6.3-astra-low-poker-pi": [
+      "poker",
+      "866202502775",
+      "edb1db6aa3b8f937afa33276a59210f531eccd4dbc2d80a5921086f45c54fb6d",
+      "0fd8824f62dcbb80c93c83410b308ce35cdcbe92279676a08b0ba694a98adee3"
+    ],
+    "gpt-6.3-astra-medium-poker-pi": [
+      "poker",
+      "866202502775",
+      "9c12e8b1561cc28805b0081eb48369515467b642018654c4749aade4e8f29fb7",
+      "5ab8bd5b5a035b1396bd4d319654c3d7955f3557daaa18d8052e7ea81374dd76"
+    ],
+    "gpt-6.3-astra-xhigh-poker-terminus-2": [
+      "poker",
+      "866202502775",
+      "7e341ef00eae1776ecf4a672a4b9d4a85b2423f7518566eaff56de0e18945ae4",
+      "7997d874f9d26b3364423908b1f7648c29e36f750a2b3c07caa216d4883e4ee3"
+    ],
+    "inkling2mini-L1-high-poker-pi": [
+      "poker",
+      "228739884e77",
+      "6d39f5e48d8ed35d7d3ec7661e30fb5426221bd29d838c39aa32a8cdb09ba4fb",
+      "a563e8ef80e084d67f47ded2605ec9f83b2451c85ecda3f4979ebad1008762af"
+    ],
+    "inkling2mini-L1-high-poker-prime-agent": [
+      "poker",
+      "490d5f37cd5a",
+      "a7554241964da0197077849c4f29bfc95ec4c8a67aba33d2d383e0471ab67746",
+      "1061e469b9393fa4c96392c8981768dab99fdf47ec66ce11d71cc32e305d7759"
+    ],
+    "inkling2mini-L1-high-poker-terminus-2": [
+      "poker",
+      "490d5f37cd5a",
+      "a8572edb1bc500b59ecb4d851ddba215d71efd5628548fef42db4a86b9b024d0",
+      "1969b1c662c2e5f63ed6ddc70851e09b4dbed92d4adbc32317781be68992c126"
+    ],
+    "inkling2mini-L1-low-poker-pi": [
+      "poker",
+      "490d5f37cd5a",
+      "d787b2f193188d20c7ddbdb76b9d4e2bae11e55db83cc85a6e373fe77a904e12",
+      "5310a31ae631454b5a00fb6fbd9b826d5e24ba1e794baa06ec7e390fb0c26e84"
+    ],
+    "inkling2mini-L1-low-poker-terminus-2": [
+      "poker",
+      "490d5f37cd5a",
+      "c9bd853c1423b3b8a1813f0750d09afc059c93059a517a7e9d50cd7d33275472",
+      "cd7945cc37e05aa85143656f810875305bdabf0399969493cb3a9371363814a0"
+    ],
+    "inkling2mini-L2-high-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "a1172c19df890f31cf4545efde6dd9b16ecf985aa37919ecc6f10ba2d88426aa",
+      "3c5efe1d5ba40bb0566279f9292e20f22b857e264e242557b5874529bf629040"
+    ],
+    "inkling2mini-L2-high-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "f851cc2e372b8e354ba1c44a6bd2dc5cebb2fdf1a39c2295d4bd048bac658ad0",
+      "575753d85e59c9fe578e3115d7982f6eb7741cab732104a163976220d4927fab"
+    ],
+    "inkling2mini-L2-high-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "db570c1505e14b58e1d45c433e6095407988e66967161972afb09c247066b39a",
+      "ee78f87b7ca82203d25db1f7f9568e23365bed3539ecd3422cea46caad4568b2"
+    ],
+    "inkling2mini-L2-low-poker-pi": [
+      "poker",
+      "3d885501ec82",
+      "9a310c547e24d37cd243e229902fbe9630df1eecaa5e5ab7d559e1c8e8031ad2",
+      "188fbc868c608d0cc7ee9fc1ee7cebf2dd89cb24a5483e9a5b5e11dc19207011"
+    ],
+    "inkling2mini-L2-low-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "9c950925054611e383fe3e90fdfdb54e282434f0faff0a941902d718ed5b37f2",
+      "dcb304857d35becbf09409fbb48c97614226719d6e78784f4c7a943dc9ea3918"
+    ],
+    "inkling2mini-L2-low-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "d52e478322efc2d0c41ffe14ee52328f37ffc9c997960e81e4fa8b26b8245837",
+      "ebba9e2e9ad96ef2152f3b2e19751be7b670cd4e55dc7de33281be5529bed53c"
+    ],
+    "inkling2mini-L3-high-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "2f3846cd889bf195621b64c7fc55d37c75d03bc971086ee029be715285550a32",
+      "877f64aff6c18fe074266f0874a41a7a22a823c635e5921d3a932b6165a62d90"
+    ],
+    "inkling2mini-L3-high-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "04a58c56506538927a6cf27e8371b9d15c95c14c762ff301a680cf2ab6b28549",
+      "ac160905e07f4c0419919a5f5a7387cc77932939d4812f13d65fe6dcd48f341d"
+    ],
+    "inkling2mini-L3-low-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "7612f797293e4a3289fcb1633d8fed6273af0887d4d0e71d8f0be4d5dceb273b",
+      "f64bbcecbe0cbdf1fbce70aa7aee00672e2b877994577b14f47315f6cc80cac2"
+    ],
+    "inkling2mini-L3-low-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "563daeaf00aa9df8ebe2b237cdd994bc2d0793ca9508d000263d1d203a4a15f0",
+      "5815a44ce24dd55ce0a157a3ee06dd34fa1493340e60282e580727ac133d7a5a"
+    ],
+    "inkling2mini-L3-low-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "8029cc91003478f68dd713af6fa3edcfe37fa8678d15604fd715cf1991714db3",
+      "aedf662378d3f77b3cff254634eb18ea5cc6c6b4c72102925949d66a8eb5758f"
+    ],
+    "inkling2mini-L4-high-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "1daccc8d733ba180c5c67ab68a30c2f4abe9cb5f91c23e77efecd01a041a0201",
+      "2c7276259e3164db5348cf3e924bd841f0491c1b194c75da67017762422e1173"
+    ],
+    "inkling2mini-L4-high-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "0dd5ac45cbeb52a549da3843daa3f9ea6cc149475f94959dfcd46bdab5da6a80",
+      "fca13fb9e180d1c944eb3c887c5d5d1fe352be48a0cc58c41e4ce363db865843"
+    ],
+    "inkling2mini-L4-high-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "585be9bb86f94dd4c6977680df38bfe90d787f9d11cdce296784062f80882ad4",
+      "e039bb9c77695690d5961854bac27dceeb2721a4a284b9d7e10e26787f8eda4e"
+    ],
+    "inkling2mini-L4-low-poker-pi": [
+      "poker",
+      "51b6a137ece1",
+      "fb1f8f20e857edeb1222581fde8aa49a793b867ad6aa4bc51620aa1c21219197",
+      "32a2d1d1c2822dc7374e1162699138d95d0a4771a085cbbf961e8a36505a17a3"
+    ],
+    "inkling2mini-L4-low-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "bf909391ed49fdd27abaa72bfc1178c516ff6fb981635f46979d7acdd027f6eb",
+      "da87f32714f9b54eba296861acaa2d39be02134a05ccccde99f599dc8561f9dc"
+    ],
+    "inkling2mini-L4-low-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "93c46f82aec452ba00784cc89189c6d3acb45951a89ad6eae804ac00b9b7c6c0",
+      "d553bce3202915dac7b3decfe289e9b9435c3da3687de6af5e43dc99ef46477d"
+    ],
+    "inkling2mini-low-poker-pi": [
+      "poker",
+      "3d885501ec82",
+      "344240226194f1a98694bb175281697898b27b55d0a0d3ea6b329705abf4fe21",
+      "59ebbce0be2dab7c2025ecd7760fe75e4485a3c4a9bc2fb5beba5958bcba9ad6"
+    ],
+    "inkling2mini-low-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "6d6a7c96056259ba858d10fa65aea4939824f215b94c7d793ecabb1a8e49091a",
+      "4eb6c022a01f129fcbfb37189efbad06a3572d0ce04d706d594ca6faa654ce83"
+    ],
+    "inkling2mini-low-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "bccc5ed3637a4bb5ce7807a016e360a8c5f5701c029d97e5afaefc0c7685926b",
+      "a692f49fe91300e487148b5d268533197299ef654022327535697e879905d466"
+    ],
+    "inkling2mini-medium-poker-pi": [
+      "poker",
+      "3d885501ec82",
+      "60909a3feff5e2d0b2c5546e574dd850b15875b2a0132ecf08f701afb29f5b13",
+      "0febc1d53f25b7b04baef29eeab333b658221b8cb5db1cbee0c5b2f6b4c935f4"
+    ],
+    "inkling2mini-medium-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "86850c4a91cb87b4f11791ebb8d828dff6a64224c4fc2b8c8670ce4f8a3fb2fa",
+      "7fe40a148be6ff88837b172362e4fef863648222da31e8e3c170fe6ead54d8fd"
+    ],
+    "inkling2mini-medium-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "b6e0faf0a6180ba3b4891ace239fdc1d6e5060963a819c26c82baaa69c672d7f",
+      "03906be71f5be8a283c2379f4b268aeecf73ea5df02302e23bb8181ca2c94d7c"
+    ],
+    "inkling2mini-none-poker-pi": [
+      "poker",
+      "3d885501ec82",
+      "a81ddfb70591e7c212c74479454258dd2cd5c028b4feae5c3f98cd307c9ac98d",
+      "7d3d2bad296c57d8ab0fad6fb1a0a9b49c04aa1f4e940208fa12889d3689d4a3"
+    ],
+    "inkling2mini-none-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "7575788068b3e8c108ba9dda5d82e8ce6244320a68f5de2d192b2bcfc60c686c",
+      "c5bc5d3b70e2e0d816d311cdf77f6022c00cae55ae989349cc11044226714691"
+    ],
+    "inkling2mini-none-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "dce1ad91174a11fb77ccbf1ab469c31b362fbbdf1946a5a6fddae24006225450",
+      "a9c6edc6c46de1cce14d5348dced1e84d971c280ee247e1dfa90ab360afdb5a5"
+    ],
+    "inkling2mini-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "ea8ec0127f6114296af841d3802f61b9c63d46fea219a478359b9494c48da303",
+      "c7007344455dd7cd0f8a5dcfca8ba0de09a9d6832386a2043a3af921c4d8ce83"
+    ],
+    "inkling2mini-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "12525c75c682dea8d2f7459c1487a0aae9ccb3ae94572652d56996101c7cb33c",
+      "11dbc01742f753420f43ce64ca00465e81d8017ad6939b6cada85835df22911f"
+    ],
+    "qwen4-35b-a3b-off-poker-pi": [
+      "poker",
+      "490d5f37cd5a",
+      "ebc362e7f0d10ab575f764f7e3fd7bb2523ac4f8f730866cd665f7745ba6d094",
+      "6e359df4da71abc127273eb46a7d1141f60623d2b56696e185f8fcefffbf5696"
+    ],
+    "qwen4-35b-a3b-poker-prime-agent": [
+      "poker",
+      "73b18ffe54a7",
+      "666ac5f6b21abb806af2ae0992d24abe88aba0a3002a6c4e6e7c4a543131932a",
+      "d71ef60dc205b55e778e0177862617cd897a430932f867716b7a40468d4488e6"
+    ],
+    "qwen4-35b-a3b-poker-terminus-2": [
+      "poker",
+      "73b18ffe54a7",
+      "2e062e784cf698a772cfb1c37dbc7ff40229e60681d69f4ccb0a45ac8482fdac",
+      "dda2bdbf4eb28b3147fc0c3090553ae1fb5d9bf8c416967eddbd13ddc96265ca"
+    ],
+    "qwen4-35b-a3b-xhigh-poker-pi": [
+      "poker",
+      "490d5f37cd5a",
+      "b8471c113191644d3a715ec7f442910081b123483e2e6efe589f8f6c94e147e6",
+      "f9f087c3700f66259f3a5457cb33d45618528fd017b70f4505fc169da5dd1050"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+FROM node:22-bookworm-slim AS node
+FROM joseki-runtime
+
+# System tools needed by terminus-2 (tmux) and prime-agent installer (curl/ca-certificates)
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates \
+    curl \
+    tmux \
+    && rm -rf /var/lib/apt/lists/*
+
+# 1. pi coding agent
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=node /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/npm
+RUN node /usr/local/lib/node_modules/npm/bin/npm-cli.js install -g @mariozechner/pi-coding-agent@0.73.1
+
+# 2. Prime Intellect prime-agent (installed into /usr/local & /opt/prime-* so non-root --user uid:gid
+#    can use the pre-bootstrapped Python REPL kernel + bundled skills inside --network=none containers)
+ENV UV_PYTHON_INSTALL_DIR=/opt/prime-uv/python
+ENV UV_CACHE_DIR=/opt/prime-uv/cache
+RUN mkdir -p /opt/prime-home /opt/prime-uv/python /opt/prime-uv/cache \
+    && curl -fsSL https://app.primeintellect.ai/prime-agent/install.sh | HOME=/opt/prime-home sh \
+    && mv /opt/prime-home/.local/share/prime-agent /usr/local/share/prime-agent \
+    && mv /opt/prime-home/.local/bin/prime-agent /usr/local/bin/prime-agent \
+    && uv pip install --python /opt/prime-home/.prime/agent/kernel-venv/bin/python \
+       /usr/local/share/prime-agent/prime-agent-runtime \
+       -e /usr/local/share/prime-agent/skills/agent-message \
+       -e /usr/local/share/prime-agent/skills/agent-observe \
+       -e /usr/local/share/prime-agent/skills/attach-image \
+       -e /usr/local/share/prime-agent/skills/compact \
+       -e /usr/local/share/prime-agent/skills/edit \
+       -e /usr/local/share/prime-agent/skills/goal \
+       -e /usr/local/share/prime-agent/skills/refine \
+       -e /usr/local/share/prime-agent/skills/rlm-heartbeat \
+       -e /usr/local/share/prime-agent/skills/websearch \
+    && chmod -R a+rX /usr/local/share/prime-agent /usr/local/bin/prime-agent /opt/prime-home /opt/prime-uv \
+    && chmod -R a+rwX /opt/prime-home/.prime/agent/kernel-venv /opt/prime-uv/cache \
+    && prime-agent --version
+
+# 3. Harbor (official Terminus-2 agent) in an isolated venv so /opt/joseki/.venv stays untouched
+RUN uv venv /opt/harbor --python 3.12 \
+    && uv pip install --python /opt/harbor/bin/python --no-cache harbor \
+    && chmod -R a+rX /opt/harbor
+
+# Ensure login shells inside tmux keep /opt/joseki/.venv/bin first on PATH
+RUN printf 'export PATH="/opt/joseki/.venv/bin:/usr/local/bin:$PATH"\n' > /etc/profile.d/joseki.sh \
+    && chmod 644 /etc/profile.d/joseki.sh
+
+# Install container-local Terminus-2 launcher
+COPY docker/joseki_terminus2.py /usr/local/bin/joseki-terminus2
+RUN chmod 755 /usr/local/bin/joseki-terminus2
