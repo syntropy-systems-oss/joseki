@@ -3,3 +3,34 @@ Copyright 2026 Syntropy Systems, Inc.
 
 This product includes software developed at Syntropy Systems, Inc.
 Licensed under the Apache License, Version 2.0.
+
+The framework includes the starter code, harness adapters and historical
+source variants. See LICENSE for the full Apache terms.
+
+Dataset attribution
+
+Joseki Benchmark Pool, Copyright 2026 Syntropy Systems, Inc.
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/datasets/syntropy-systems/joseki/tree/22d6e5c4429a7fcea6f71c109f41e05158746d8c
+https://huggingface.co/datasets/syntropy-systems/joseki/tree/18ce830b368c62b1fdcd58b23105f1d8fa3f6e4e
+
+The run and source indexes, ONNX layout index, example settings and
+documentation select, reorganize or summarize public dataset metadata.
+The layout index describes how to recover graded file hashes. It contains
+no weights. The dataset license and its disclaimer of warranties apply to
+the dataset material. Submitted recipes, trained checkpoints and match
+tables are available separately from the dataset publisher.
+
+Separate software
+
+This source distribution contains Joseki integrations. Users install the
+libraries, harnesses and container components separately under their own
+terms. In particular, python-chess and the chess library are licensed under
+GPL-3.0-or-later. Their source and license are available at
+https://pypi.org/project/python-chess/1.999/
+https://pypi.org/project/chess/1.11.2/
+
+The Apache license for Joseki does not relicense these components. Preserve
+the applicable licenses, notices and source obligations when distributing
+a combined build.
